@@ -1,5 +1,6 @@
 import { marked } from "../node_modules/marked/lib/marked.esm.js";
 import { getJson, getComponent, params} from "./main.js"
+import {putMC, getMC, deleteMC} from "./db.js"
 
 const title = document.getElementById("TITLE");
 const uploadDate = document.getElementById("UPLOAD-DATE");
@@ -141,20 +142,34 @@ async function renderArticle(mdPath){
     contentSection.innerHTML = html;
 }
 
-function saveMultipleChoices() {
+function saveMultipleChoices(quizId, answers) {
+    // putMC(answers);
+    // console.log(quizId, answers);
+
+    console.log("saving", answers);
+    const articleId = params.get("ip");
+    putMC(`${articleId}_${quizId}`, answers)
 
 }
 
-function loadSavedMultipleChoices(quiz){
-    return false;
+async function loadSavedMultipleChoices(quiz){
+
+    // console.log("loading");
+    const articleId = params.get("ip");
+
+    // console.log(`${articleId}_${quizId}`)
     const quizId = quiz.dataset.quizId;
-    
-    const userAnswers = "CBB";
+    const userAnswers = await getMC(`${articleId}_${quizId}`);
+
+    if (!userAnswers) return false;
+
+    // console.log("loaded", userAnswers);
 
     const questions = quiz.querySelectorAll("fieldset");
 
     questions.forEach((question, questionId) => {
         const options = question.querySelectorAll('input[type="radio"]');
+
         options.forEach((option, optionId) => {
             if (option.value == userAnswers[questionId]){
                 option.checked = true;
@@ -165,20 +180,29 @@ function loadSavedMultipleChoices(quiz){
     return true;
 }
 
-function submitMultipleChoices(quiz) {
+
+function submitMultipleChoices(quiz, save=true) {
+
     const correctAnswers = quiz.dataset.correctAnswers;
 
     const questions = quiz.querySelectorAll("fieldset");
 
     let correctAnsCnt = 0;
+    let userAnswers = "";
 
     questions.forEach((question, questionId) => {
         question.disabled = true;
 
         const options = question.querySelectorAll('input[type="radio"]');
 
+        let thisAnswer = "_"; //need renaming
+
         options.forEach((input) => {
             const label = input.closest("label");
+
+            if (input.checked){
+                thisAnswer = input.value;
+            }
 
             if (input.value == correctAnswers[questionId]) {
                 label.classList.add("correctOption");
@@ -190,8 +214,10 @@ function submitMultipleChoices(quiz) {
                 label.classList.add("incorrectOption");
             }
         });
-
+        userAnswers += thisAnswer; 
     });
+
+    if (save) saveMultipleChoices(quiz.dataset.quizId, userAnswers);
 }
 
 function resetMultipleChoices(quiz){
@@ -207,15 +233,20 @@ function resetMultipleChoices(quiz){
             const input = label.querySelector("input");
             input.checked = false;
         });
+
+    const quizId = quiz.dataset.quizId;
+    const articleId = params.get("ip");
+
+    deleteMC(`${articleId}_${quizId}`);
 }
 
-function renderMultipleChoices() {
+async function renderMultipleChoices() {
     const quizzes = contentSection.querySelectorAll("quiz");
 
     if (quizzes === null) return;
 
     // get each quizBlock to convert to radio buttons
-    quizzes.forEach((quiz, quizId) => {
+    quizzes.forEach(async (quiz, quizId) => {
         // get the answers from details tags in md
         const details = quiz.querySelector("details");
         const correctAnswers = details.querySelector("p").innerHTML.replace(/[^A-D]/g, "");
@@ -290,15 +321,19 @@ function renderMultipleChoices() {
         resetButton.addEventListener("click", () => {
             resetMultipleChoices(quiz);
         });
+        quiz.append(submitButton, resetButton);
 
-        if (loadSavedMultipleChoices(quiz)){
-            submitMultipleChoices(quiz);
+        if (await loadSavedMultipleChoices(quiz)){
+            submitMultipleChoices(quiz, false);
         }
 
-        quiz.append(submitButton, resetButton);
+
     });
 }
 
+
+
+//========== FILL QUiZZES ==========//
 
 function saveFillAnswer(quizBlockId, userAnswers){
 
@@ -318,7 +353,7 @@ function loadFillQuizzes(questions, quizBlockId){
 
     questions.forEach((question, questionId) => {
 
-        const input = question.querySelector(".input-box");
+        const input = question.querySelector(".fill-in-box");
 
         const answer = input.value;
         // add refine
@@ -343,8 +378,12 @@ function loadFillQuizzes(questions, quizBlockId){
 function resetFillQuizzes(questions){
     questions.forEach((question) =>{
 
-        const input = question.querySelector(".input-box");
+        const input = question.querySelector(".fill-in-box");
         input.value = "";
+
+        const fixBox = question.querySelector(".fix-box");
+
+        fixBox.textContent = "";
 
         question.classList.remove("correctOption");
         question.classList.remove("incorrectOption");
@@ -359,26 +398,21 @@ function submitFillQuizzes(questions, answers){
 
     questions.forEach((question, questionId) => {
 
-        const input = question.querySelector(".input-box");
+        const input = question.querySelector(".fill-in-box");
+        const answer = input.value.replace(/\s+/g, ' ').trim();
 
-        const answer = input.value;
-        // add refine
+        const fixBox = question.querySelector(".fix-box");
 
-        if (answer == answers[questionId]){
+        //  fix later for white space
+        if (answers[questionId].split(" | ").includes(answer)){
             question.classList.add("correctOption");
-        }
-        else if (answer === ""){
-            input.value = answers[questionId];
-            question.classList.add("incorrectOption");
         }
         else{
             question.classList.add("incorrectOption");
-            input.value += ` (${answers[questionId]})`;
+            fixBox.textContent = answers[questionId];
         }
-
+        input.value = answer;
         input.disabled = true;
-
-        // input.classList.add("chosen");
     });
 }
 
@@ -413,12 +447,18 @@ function renderFillQuizzes(){
 
             const input = document.createElement("input");
             input.type = "text";
+            input.autocapitalize = "none";
             input.name = `quiz-${quizId}-question${questionId}`;
-            input.classList.add("input-box");
+            input.classList.add("fill-in-box");
+
+            const fixBox = document.createElement("span");
+            fixBox.classList.add("fix-box");
 
             const span = question.querySelector("span");
 
-            span.replaceChildren(input);
+            span.classList.add("fill-space");
+
+            span.replaceChildren(input, fixBox);
 
         });
         
@@ -432,13 +472,19 @@ function renderFillQuizzes(){
         resetButton.innerText = "Làm bài"
         
         submitButton.addEventListener("click", () => {
-            console.log("submitted fill quizzes");
+            // console.log("submitted fill quizzes");
+
+            if (submitButton.classList.contains("disabled-button")) return;
+
             submitFillQuizzes(questions, answers);
+
+            submitButton.classList.add("disabled-button");
         });
 
         resetButton.addEventListener("click", () => {
-            console.log("reset");
+            // console.log("reset");
             resetFillQuizzes(questions);
+            submitButton.classList.remove("disabled-button");
         });
 
         quizBlock.appendChild(submitButton);
@@ -448,27 +494,66 @@ function renderFillQuizzes(){
     });
 }
 
+function createElementWithClasses(element, classes){
+    const ele = document.createElement(element);
+    for (const _class of classes){
+        ele.classList.add(_class);
+    }
+    return ele;
+}
 
 
-// function renderTFQuizzes(){
-//     const quizBlocks = document.querySelectorAll("tf-quiz");
+function renderTFQuizzes(){
+    const quizBlocks = document.querySelectorAll("tf-quiz");
 
-//     // console.log()
+    quizBlocks.forEach((quizBlock, quizBlockId) => {
 
-//     quizBlocks.forEach(quizBlock => {
-//         const ol = quizBlock.querySelector("ol");
-//         const li = ol.querySelectorAll("li");
+        const ols = quizBlock.querySelector("ol");
 
+        const statements = ols.querySelectorAll(":scope > li")
 
-//     });
-// }
+        // console.log(statements);
 
+        const table = document.createElement("div");
+        
+        statements.forEach((statement, statementId) => {
+            // console.log(statement);
 
+            const statementDiv = document.createElement("div");
+            statementDiv.classList.add("statement");
+            const p = document.createElement("p");
 
+            p.innerText = statement.querySelector("p").innerText;
+            
+            const tfDiv = document.createElement("div");
+            tfDiv.classList.add("tf-div");
 
+            const tinput = document.createElement("input");
+            tinput.type="radio";
+            tinput.name = `${quizBlockId}-${statementId}`;
+            tinput.value = "true";
+
+            const finput = document.createElement("input");
+            finput.type="radio";
+            finput.name = `${quizBlockId}-${statementId}`;
+            finput.value = "false";
+            
+            tfDiv.appendChild(tinput);
+            tfDiv.appendChild(finput);
+            
+            statementDiv.appendChild(p);
+            statementDiv.appendChild(tfDiv);
+            
+            table.append(statementDiv);
+        });
+
+        quizBlock.appendChild(table);
+
+    });
+}
 
 renderMultipleChoices();
 renderFillQuizzes();
-// renderTFQuizzes();
+renderTFQuizzes();
 
 

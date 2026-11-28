@@ -175,6 +175,7 @@ Lưu ý rằng ta đôi khi cần có giới từ phù hợp để nối động
 
 ### Bài tập
 
+
 <fill-quiz>
 
 <div class="question-box">
@@ -182,7 +183,7 @@ Lưu ý rằng ta đôi khi cần có giới từ phù hợp để nối động
 1. I think John has taken my jacket.
 <br>&rarr; I think my jacket <span>_______________</span> John.
 
-2. You should cook the chicken for at leat an hour.
+2. You should cook the chicken for at least an hour.
 <br>&rarr; The chicken <span>_______________</span> for at least an hour.
 
 3. They're showing that film at the cinema in town.
@@ -201,13 +202,15 @@ Lưu ý rằng ta đôi khi cần có giới từ phù hợp để nối động
 
 <details>
 
+<summary><b>Đáp án</b></summary>
+
 1. has been taken by
 
 2. should be cooked
 
-3. is being shown
+3. is being shown | is being showed
 
-4. hadn't been invented
+4. hadn't been invented | had not been invented
 
 5. was being done by
 
@@ -330,6 +333,81 @@ S(O1) + be + allowed + to-V
 S + help + O + V
 
 S(O) + be helped to-V + (by + O(S))
+
+
+
+<quiz>
+
+1. We ________ a swimming pool put in this week.
+    - A. get
+    - B. are having
+    - C. have
+    - D. have got
+
+2. Why don't you get a doctor ________ at your arm?
+    - A. to took
+    - B. looked
+    - C. look
+    - D. be looking
+
+3. My teeth were a little yellow so I ________ by the dentist.
+    - A. had cleaned
+    - B. have them cleaned
+    - C. was cleaned them
+    - D. had them cleaned
+
+4. Stuart's think of having ________ !
+    - A. made
+    - B. got
+    - C. did
+    - D. took
+
+5. My sister ________ her ear last weekend.
+    - A. made
+    - B. got
+    - C. did
+    - D. look
+
+6. Mum and Dad didn't fancy cooking, so we got a pizza ________ .
+    - A. be delivered
+    - B. to be delivered
+    - C. delivered
+    - D. deliver
+
+7. You should ________ a professional to check your house for earthquake damage.
+    - A. have
+    - B. make
+    - C. take
+    - D. get
+
+8. Kelly wanted to have a live band ________ at her wedding.
+    - A. to be played 
+    - B. play
+    - C. played
+    - D. been playing
+
+9. Can we ________ this summer?
+    - A. get installed air-conditioning
+    - B. get air-conditioning
+    - C. have installed air-conditioning
+    - D. have air-conditioning installed
+
+10. We _________ while we were on holiday.
+    - A. were burgled our house
+    - B. had our house burgled
+    - C. had burgled our house
+    - D. got burgled our house
+
+<details>
+
+<summary><b>Đáp án</b></summary>
+
+<p>1. B 2. A 3. D 4. 5. C </p>
+
+</details>
+
+</quiz>
+
 
 
 <!-- 

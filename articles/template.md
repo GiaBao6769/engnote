@@ -55,7 +55,7 @@ I can help you draft the exact syntax you need.
 
  ## 1. Multiple choices
 
- <quiz data-answers="AB">
+ <quiz data-ver='1'>
  
  1. This is the first question
 	- A. Choices 1 (correct)
@@ -84,13 +84,24 @@ I can help you draft the exact syntax you need.
 
 ## 2. True/False
 
+
 <tf-quiz>
 
 1. Statement 1
+	- True
+	- False
 2. Statement 2
+	- True
+	- False
 3. Statement 3
+	- True
+	- False
 4. Statement 4
+	- True
+	- False
 5. Statement 5
+	- True
+	- False
 
 </tf-quiz>
 

@@ -91,6 +91,8 @@ body.darkmode{
 body{
     background-color: var(--clr-bg);
     color: var(--clr-font);
+
+    /* background-color: red; */
 }
 
 *{

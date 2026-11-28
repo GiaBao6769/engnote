@@ -17,17 +17,17 @@
         "type": "group",
         "paths": 
         [
-            "english/tenses/tense.md",
+            { "type": "indirect-path", "path": "tense" },
 
-            "english/tenses/present_simple.md",
-            "english/tenses/present_continuous.md",
-            "english/tenses/present_perfect.md",
+            { "type": "indirect-path", "path": "present_simple" },
+            { "type": "indirect-path", "path": "present_continuous" },
+            { "type": "indirect-path", "path": "present_perfect" },
+
+            { "type": "indirect-path", "path": "past_simple" },
+            { "type": "indirect-path", "path": "past_perfect" },
             
-            "english/tenses/past_simple.md",
-            "english/tenses/past_perfect.md",
-            
-            "english/tenses/future_simple.md",
-            "english/tenses/future_continuous.md"
+            { "type": "indirect-path", "path": "future_simple" },
+            { "type": "indirect-path", "path": "future_continuous" }
         ]
     },
 
@@ -49,19 +49,13 @@
 
         "paths":
         [
-            {
-                "type": "indirect-path",
-                "path": "passive_voice"
-            },
+            { "type": "indirect-path", "path": "passive_voice" },
 
             "english/miscellaneous/comparative.md",
             "english/miscellaneous/superlative.md",
 
             "english/miscellaneous/inversion.md",
-            {
-                "type": "indirect-path",
-                "path": "irregular_verbs_table"
-            }
+            { "type": "indirect-path", "path": "irregular_verbs_table" }
         ]
     },
 
@@ -71,7 +65,8 @@
         "type": "group",
         "paths":
         [
-            "english/vocabulary/school.md"
+            { "type": "indirect-path", "path": "school_vocabulary" }
+            
         ]
     }
 ],
@@ -85,7 +80,8 @@
 
         "paths": 
         [
-            "template.md",
+            { "type": "indirect-path", "path": "template" },
+            "tftemp.md",
             "english/miscellaneous/grammar.md",
             "english/phrase-clause-sentence/phrase.md",
             "english/phrase-clause-sentence/relative_clause.md",
