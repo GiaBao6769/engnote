@@ -16,9 +16,9 @@ request.onerror = function (event) {
 request.onupgradeneeded = () => {
     const db = request.result;
 
-    // db.createObjectStore("multiple-choice", {
-    //     keyPath: "quiz_id"
-    // });
+    db.createObjectStore("multiple-choice", {
+        keyPath: "quiz_id"
+    });
 
     db.createObjectStore("fill-in", {
         keyPath: "quiz_id"
