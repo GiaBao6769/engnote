@@ -18,7 +18,6 @@ was/were
 
 - Ví dụ các tenses phải đủ cả 3 dạng khẳng định, phủ định, câu hỏi; đa dạng chủ ngữ; các dạng chia của động từ.
 
-
 tags:
 
 c - categories in _articles_
@@ -33,6 +32,10 @@ Capitalize the first letter in the paranthesis if the word/phrase it indicate is
 # TO-DO LIST
 
 ## Articles
+
+- other - another - others - the other(s)
+
+- 'the'
 
 - Thêm các đoạn hoặc bài văn dài thay vì chỉ có ví dụ trong các bài viết [ ]
 
@@ -93,6 +96,8 @@ maybe put the preposition signals to a separated article and only refer to it as
 
 ## Coding
 
+- unify the name for fill-in quiz
+
 - add 2 class 'display-on-darkmode' and 'display-on-lightmode' so that img can be switched between two mode
 
 - make table not overflow
@@ -113,6 +118,9 @@ maybe put the preposition signals to a separated article and only refer to it as
 
 - improve web performance
 
+## Design
+
+- Multiple page icons for each section (all articles, article, home, etc.)
 
 
 # NEED IMPROVEMENT;
@@ -156,14 +164,6 @@ Create a page template containing information about an author.
 Add link leading to author profile pages in the article credit.
 
 ## Subgroups
-
-## Quizzes in articles
-
-Mutiple choices
-
-Choosing words in a box and drag to blank spaces to complete a full-meaning sentence.
-
-Save answers to localStorage, add clear answers.
 
 ## Add separate all_articles page (for English, Math, IT, etc.)
 

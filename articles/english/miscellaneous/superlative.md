@@ -9,122 +9,142 @@ thumbnail: "./images/superlative_thumbnail.png"
 
 ![](./../../../images/superlative_thumbnail.png)
 
-<div class="center-div">
-    <div id="CONTENT-SUMMARY">
-        <h1><a>I. GIỚI THIỆU VỀ CẤU TRÚC SO SÁNH NHẤT</a></h1>
-        <h1><a>II. CẤU TRÚC SO SÁNH NHẤT CỦA TÍNH TỪ</a></h1>
-        <h2><a>1. Dạng so sánh nhất của tính từ</a></h2>
-        <h2><a>2. Cấu trúc so sánh nhất của tính từ</a></h2>
-        <h1><a>III. CẤU TRÚC SO SÁNH NHẤT CỦA TRẠNG TỪ</a></h1>
-        <h2><a>1. Dạng so sánh nhất của trạng từ</a></h2>
-        <h2><a>2. Cấu trúc so sánh nhất của trạng từ</a></h2>
-    </div>
-</div>
 
 Bài viết này được viết dựa trên các định nghĩa được viết ở bài [_So sánh hơn_](article.html?p=english/miscellaneous/comparative.md).
 
 # I. GIỚI THIỆU VỀ CẤU TRÚC SO SÁNH NHẤT
 
-So sánh nhất (superlative structures) được dùng để so sánh từ ba đối tượng trở lên. Cấu trúc này được dùng với tính từ hoặc trạng từ để diễn tả đối tượng vượt trội nhất trong nhóm.
+_So sánh nhất_ được dùng khi so sánh từ ba đối tượng trở lên, được sử dụng với tính từ hoặc trạng từ để diễn tả đối tượng vượt trội nhất trong nhóm.
 
 # II. CẤU TRÚC SO SÁNH NHẤT CỦA TÍNH TỪ
 
 ## 1. Dạng so sánh nhất của tính từ
 
-Dạng so sánh nhất của tính từ biểu diễn nghĩa tốt nhất, vượt trội nhất ở khía cạnh mà tính từ thể hiện. Ngoài ra, chúng ta cũng có thể biểu thị nghĩa kém nhất.
-
+Dạng so sánh nhất của tính từ mang nghĩa tốt nhất, vượt trội nhất ở khía cạnh mà tính từ thể hiện. Ngoài ra, chúng ta cũng có thể biểu thị nghĩa kém nhất.
 
 
 Đối với *tính từ ngắn*, dạng so sánh nhất của chúng được thêm đuôi *-est* vào cuối. Ví dụ:
 
-- tall → tallest <silent>_(cao nhất)_</silent>
-- fast  → fastest <silent>_(nhanh nhất)_</silent>
-- small → smallest <silent>_(nhỏ nhất)_</silent>
-- large → largest <silent>_(lớn nhất)_</silent>
-- big → biggest <silent>_(to nhất)_</silent>
-- happy → happiest <silent>_(hạnh phúc nhất)_</silent>
-- narrow → narrowest <silent>_(hẹp nhất)_</silent>
+- tall &rarr; tallest <silent>_(cao nhất)_</silent>
+- fast  &rarr; fastest <silent>_(nhanh nhất)_</silent>
+- small &rarr; smallest <silent>_(nhỏ nhất)_</silent>
+- large &rarr; largest <silent>_(lớn nhất)_</silent>
+- big &rarr; biggest <silent>_(to nhất)_</silent>
+- long &rarr; longest <silent>_(dài nhất)_</silent>
+- happy &rarr; happiest <silent>_(hạnh phúc nhất)_</silent>
+- narrow &rarr; narrowest <silent>_(hẹp nhất)_</silent>
 
-Đối với *tính từ dài*, ta thêm *most* vào phía trước tính từ. Ví dụ:
+Đối với *tính từ dài*, ta thêm trạng từ so sánh *most* vào phía trước tính từ. Ví dụ:
 
-- beautiful → most beautiful
-- expensive → most expensive
-- important → most important
-- difficult → most difficult
+- beautiful &rarr; most beautiful
+- expensive &rarr; most expensive
+- important &rarr; most important
+- difficult &rarr; most difficult
+- comfortable &rarr; most comfortable
+- interesting &rarr; most interesting
 
 Các tính ngoại lệ từ có dạng đặc biệt khi so sánh nhất bao gồm:
-- good → best
-- bad → worst
-- much/many → most
-- little → least
-- far → farthest/furthest
-- old → eldest (khi chỉ sự lớn tuổi trong gia đình)
+
+- good &rarr; best
+- bad &rarr; worst
+- much/many &rarr; most
+- little &rarr; least
+- far &rarr; farthest/furthest
+- old &rarr; eldest (khi chỉ sự lớn tuổi trong gia đình)
 
 <br>
 
-Khi muốn diễn đạt ý nghĩa kém nhất, ta thêm _least_ trước tính từ (trong trường hợp này tính từ ngắn không thêm đuôi _-est_.
+Khi muốn diễn đạt ý nghĩa kém nhất, ta thêm trạng từ so sánh _least_ trước tính từ (trong trường hợp này tính từ ngắn không thêm đuôi _-est_).
 
-- beautiful → least beautiful
-- difficult → least difficult
-- important → least important
-- smart → least smart
-- happy → least happy
+- beautiful &rarr; least beautiful
+- difficult &rarr; least difficult
+- important &rarr; least important
+- smart &rarr; least smart
+- happy &rarr; least happy
 
 ## 2. Cách sử dụng tính từ so sánh nhất
 
-Tính từ so sánh nhất về bản chất vẫn là tính từ. Vì vậy, tính từ so sánh nhất có thể được dùng để bổ nghĩa cho chủ ngữ hoặc cho danh từ. Lưu ý, ta luôn cần mạo từ _the_ đứng trước tính từ so sánh nhất vì đối tượng được so sánh luôn xác định, bất kể có danh từ phía sau hay không.
+Tính từ so sánh nhất về bản chất vẫn là tính từ. Vì vậy, tính từ so sánh nhất có thể được để bổ nghĩa cho chủ ngữ hoặc cho danh từ. Lưu ý, ta luôn cần mạo từ _the_ đứng trước tính từ so sánh nhất vì đối tượng được so sánh luôn xác định, bất kể có danh từ phía sau hay không.
 
-**"the" + Adj (dạng so sánh nhất) + N**
+<center><div class="text-box">
 
-**S + be (chia theo thì) + "the" + Adj (dạng so sánh nhất) + (N)**
+**_the_ + Adj<sub>(dạng so sánh nhất)</sub>**
 
-với "N" là danh từ đối tượng đang được so sánh.
+</div></center>
+
+- A rainy evening is the best.
+- This is by far the worst day ever.
+- Traffic in narrow roads is the worse during rush hour.
+- Apphrodite is the most beautiful among goddesses according to Greek Mythology.
+
+
+<center><div class="text-box">
+
+**_the_ + Adj<sub>(dạng so sánh nhất)</sub> + N**
+
+</div></center>
 
 - The most difficult subject for me is Math.
-- A rainy evening is the best.
 - John is the smartest person in this class.
-- This is by far the worst day ever.
 - That was the most scary movie I had ever watched.
+- It was the least interesting movie I've seen all year.
 - Bill Gates used to be the richest person in the world.
+- Who is the most important person to you?
 
 
 # III. CẤU TRÚC SO SÁNH NHẤT CỦA TRẠNG TỪ
+
 ## 1. Dạng so sánh nhất của trạng từ
 
 Các trạng từ thường được dùng ở dạng so sánh nhất là các trạng từ chỉ cách thức.
 
 Đối với trạng từ ngắn, ta thêm đuôi *-est* vào cuối. Ví dụ:
-- fast → fastest
-- hard → hardest
-- early → earliest
-- late → latest
-- early → earliest
+- fast &rarr; fastest
+- hard &rarr; hardest
+- early &rarr; earliest
+- late &rarr; latest
+- early &rarr; earliest
 
-Đối với trạng từ dài, ta thêm từ *most* vào phía trước nó. Ví dụ:
-- carefully → most carefully
-- quickly → most quickly
-- efficient → most efficient
+Đối với trạng từ dài, ta thêm trạng từ so sánh *most* vào phía trước nó. Ví dụ:
+
+- easily &rarr; most easily
+- carefully &rarr; most carefully
+- quickly &rarr; most quickly
+- effectively &rarr; most effectively
 
 Một số trạng từ ngoại lệ có dạng đặc biệt bao gồm:
-- well → best
-- badly → worst
-- far → farthest/furthest
-- much → most
-- little → least
 
-Khi muốn diễn đạt ý nghĩa kém nhất, ta thêm *least* trước trạng từ (trong trường hợp này, trạng từ ngắn không thêm đuôi _-est_). Ví dụ:
+- well &rarr; best
+- badly &rarr; worst
+- far &rarr; farthest/furthest
+- much &rarr; most
+- little &rarr; least
 
-- efficient &rarr; least efficient 
-- important &rarr; least important 
+Khi muốn diễn đạt ý nghĩa kém nhất, ta thêm trạng từ so sánh *least* trước trạng từ (trong trường hợp này, trạng từ ngắn không thêm đuôi _-est_). Ví dụ:
+
+- fast &rarr; least fast 
+- carefully &rarr; least carefully 
+- frequently &rarr; least frequently
 
 ## 2. Cách sử dụng trạng từ so sánh nhất
 
-Trạng từ so sánh nhất có tác dụng tương tự một trạng từ thường để để bổ nghĩa cho động từ, nhưng ta luôn cần có mạo từ _the_ phía trước trạng từ so sánh nhất.
+Trạng từ so sánh nhất có tác dụng tương tự một trạng từ thông thường để bổ nghĩa cho động từ, nhưng ta luôn cần có mạo từ _the_ phía trước trạng từ so sánh nhất.
 
-**S + VP + "the" + Adv (dạng so sánh nhất)**
+<center><div class="text-box">
 
-- Mark runs the fastest in our school.
-- Linda speaks English the most fluenly in our class.
+**__the__ + Adv<sub>(dạng so sánh nhất)</sub>**
+
+</div></center>
+
+- Mark runs <u>the fastest</u> in our school.
+- Linda speaks English <u>the most fluently</u> in our class.
+- He performed <u>the worst</u> because he didn’t prepare.
+- She sang <u>the most impressively</u> of all the competitors.
+- Those who work <u>the hardest</u> are not necessarily the most successful.
+- The older printer ran <u>the least efficiently</u>.
+- You drive <u>the least carefully</u> when you are drunk.
+
+
 
 <!-- 
 # NOTE (unformatted)
@@ -143,4 +163,10 @@ unhappiest least happy
 Least widely popular 
 
 Than 
-</div> -->
+
+
+DISTINGUISH
+- You answered most questions correctly.
+
+
+ -->

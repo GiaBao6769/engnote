@@ -27,3 +27,14 @@ Pluralization Rules
 • Nouns ending in -f or -fe: Many change to -ves (leaf → leaves), though exceptions add -s (roof → roofs).
 • Nouns ending in -o: Some take -es (hero → heroes) and others take -s (photo → photos, video → videos)—verify in a dictionary or style guide.
 • Irregular and invariable nouns: Memorize irregular shifts (child → children, man → men) and unchanged forms (sheep, series, species).
+
+
+• Core modal verbs: can, could, may, might, must, shall, should, will, would (followed by a base verb without to).
+• Semi-modals and expressions: have to, ought to, need to, dare, be able to, be supposed to.
+• Modal adverbs and adjectives: probably, possibly, certainly, maybe, likely, necessary
+
+
+__Affixes__
+
+https://worthytutors.com/types-of-affixes-in-english-prefix-suffix-infix/
+

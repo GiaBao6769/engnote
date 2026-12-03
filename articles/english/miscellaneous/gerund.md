@@ -132,7 +132,7 @@ _Danh động từ sở hữu_ là trường hợp khi một _từ sở hữu_ (
 
 - I really appreciate *your helping me*.<br><silent>(Tôi rất trân trọng việc bạn giúp tôi)</silent>
 
-- We are surprised at *John's leaving* so early.<br><silent>(Chúng tôi rất bất ngờ về việc John đi về sớm.)</silent>
+- We are surprised at *John's leaving* so early.<br><silent>(Chúng tôi rất bất ngờ về việc John rời đi về sớm.)</silent>
 
 Cấu trúc _danh động từ sở hữu_ là một cụm có sắc thái _trang trọng_. Trong văn nói _không trạng trọng_, người nói thường sử dụng _đại từ_ ở dạng _tân ngữ_ hoặc _danh từ_ ở dạng thông thường thay cho dạng sở hữu. 
 

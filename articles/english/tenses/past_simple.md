@@ -26,11 +26,11 @@ Thì _quá khứ đơn_ được dùng để diễn tả:
 
 # 2. CẤU TRÚC
 
-Động từ trong thì _quá khứ đơn_ được chia ở dạng _quá khứ_.
+Động từ trong thì _quá khứ đơn_ được chia ở dạng _quá khứ_ và phân thành hai nhóm. Trong đó, _động từ có quy tắc (regular verb)_ được thêm đuôi _-ed_ ở cuối, còn _động từ bất quy tắc (irregular verb)_ được biến đổi riêng biệt đối với từng từ.
 
-[Bảng chia động từ bất quy tắc](article.html?ip=irregular_verbs_table)
+[Tham khảo bảng chia động từ bất quy tắc](article.html?ip=irregular_verbs_table)
 
-## 1. Đối với động từ _be_
+## 1.1. Đối với động từ _be_
 
 Động từ _be_ được chia là _was_ với hoặc _were_ tùy theo chủ ngữ chính trong mệnh đề.
 
@@ -70,7 +70,7 @@ Trong đó:
 
 **Thông tin thêm:** ở một số phương ngữ, _you_ có thể đi cùng với _was_. Tuy nhiên, _you were_ vẫn là cách chính thức và thông dụng trong tiếng Anh.
 
-## 2. Đối với các động từ khác
+## 2.2. Đối với các động từ khác
 
 Các động từ chia ở dạng _quá khứ_ được phân thành 2 nhóm và biến đổi theo cách khác nhau:
 
@@ -109,9 +109,9 @@ Trong đó:
 
 # 3. MỘT VÀI DẤU HIỆU
 
-Thì *\_quá khứ đơn\_* thường đi kèm với các trạng từ, cụm trạng từ chỉ thời gian hoặc các mệnh đề chỉ thời gian trong quá khứ.
+Thì _quá khứ đơn_ thường đi kèm với các trạng từ, cụm trạng từ chỉ thời gian hoặc các mệnh đề chỉ thời gian trong quá khứ.
 
-## 1. Trạng từ và cụm trạng từ chỉ thời gian
+## 3.1. Trạng từ và cụm trạng từ chỉ thời gian
 
 - **yesterday** (adv): hôm qua
     - yesterday morning / afternoon / evening
@@ -158,7 +158,7 @@ Thì *\_quá khứ đơn\_* thường đi kèm với các trạng từ, cụm tr
 - **in + [giai đoạn trong quá khứ]** (prepP):
     - in the 1990s
 
-## 2. Các cụm từ chỉ sự lặp lại trong quá khứ
+## 3.2. Các cụm từ chỉ sự lặp lại trong quá khứ
 
 - **every + khoảng thời gian / đơn vị thời gian** (detP)
     - every day

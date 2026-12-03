@@ -101,6 +101,31 @@ Ngoài ra, để so sánh trực tiếp hai đối tượng, ta sử dụng _tha
 - This method is not _better_ than the old one.
 - This method is _less efficient_ than the old one.
 		
+
+## Bài tập
+
+<fill-quiz>
+
+<div class="question-box">
+
+1. Tom is 160 cm tall. Peter is 170 cm tall.<br>Tom is <span>________</span> (__short__) than Peter
+
+2. Rabbits are <span>________</span> (__fast__) than turtles.
+
+
+</div>
+
+<details>
+
+<summary>Đáp án</summary>
+
+1. shorter
+2. faster
+
+</details>
+
+</fill-quiz>
+
 # 3. SO SÁNH HƠN CỦA TRẠNG TỪ
 
 ## 3.1. Dạng so sánh hơn của trạng từ

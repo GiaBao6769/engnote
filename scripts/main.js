@@ -65,7 +65,7 @@ async function addComponent(targetId, componentId){
 export const params = new URLSearchParams(window.location.search);
 const permission = params.get("per");
 
-if (permission === "restrict"){
+if (permission === "r"){
     await addComponent("#NAVBAR" ,"#NAVBAR-RESTRICT-TEMP")
 }
 else{

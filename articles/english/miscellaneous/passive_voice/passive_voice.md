@@ -5,6 +5,7 @@ description: ""
 upload-date: "21/11/2026"
 update-date: "22/11/2026"
 thumbnail: "./images/structures_thumbnail.png"
+id: "passive_voice"
 tags: ["chưa hoàn thành", "chưa có bài tập"]
 ---
 
@@ -71,7 +72,7 @@ Trong đó:
 
 ### Các thành phần bổ trợ cho cấu trúc bị động
 
-### Cụm tác nhân (by-agent)
+#### Cụm tác nhân (by-agent)
 
 _Cụm tác nhân_ là một cụm giới từ cung cấp thông tin về tác nhân của hành động trong một mệnh đề bị động. Cụm này có cấu trúc như sau:
 
@@ -89,7 +90,7 @@ Vị trí của _cụm tác nhân_ có thể đứng đằng sau động từ b�
 
 - The theft has been arrested yesterday <u>by the police</u>.
 
-### Cụm phương tiện (instrumental phrase)
+#### Cụm phương tiện (instrumental phrase)
 
 _Cụm phương tiện_ là một cụm giới từ cung cấp thông tin về dụng cụ, công cụ được sử dụng gây ra hành động. Cụm này có cấu trúc như sau:
 
@@ -105,7 +106,16 @@ __with + *[công cụ]*__
 
 - The cake is cut with a knife.
 
-<!-- position of by-agent in a clause -->
+<!-- position of by-agent in a clause 
+
+By-agent phrase	Cụm tác nhân
+Instrumental phrase	Cụm công cụ
+Means phrase	Cụm phương tiện
+Manner phrase	Cụm cách thức
+
+By + people and means*
+
+-->
 
 <!-- ### 2.1. Thể bị động đơn giản
 
@@ -304,9 +314,16 @@ Trong đó:
 
 - Werewolves were believed to have been given the power to change form by the Devil in return for acting as his servants. <!-- CITE https://www.worldwidewords.org/qa-sil1.html -->
 
-## 5. Cấu trúc bị động của động từ causative
 
-(Chưa hoàn thành)
+---
+---
+---
+---
+---
+
+# Chưa hoàn thành
+
+## 5. Cấu trúc bị động của động từ causative
 
 ### 5.1. Have/Get
 

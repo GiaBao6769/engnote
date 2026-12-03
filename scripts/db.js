@@ -6,7 +6,7 @@ const indexDB =
     window.shimIndexedDB;
 
 
-const request = indexDB.open("quizDatabase", 1);
+const request = indexDB.open("quizDatabase", 2);
 
 request.onerror = function (event) {
     console.error("An error occuered with IndexedDB");
@@ -16,8 +16,12 @@ request.onerror = function (event) {
 request.onupgradeneeded = () => {
     const db = request.result;
 
-    db.createObjectStore("multiple-choice", {
-        keyPath: "quiz_id",
+    // db.createObjectStore("multiple-choice", {
+    //     keyPath: "quiz_id"
+    // });
+
+    db.createObjectStore("fill-in", {
+        keyPath: "quiz_id"
     });
 };
 
@@ -27,7 +31,9 @@ request.onsuccess = () => {
 }
     
 
-function putEntry(db, storeName, data){
+export function putEntry(storeName, data){
+    const db = request.result;
+
     return new Promise((resolve, reject) => {
         const transaction = db.transaction(storeName, "readwrite");
         const store = transaction.objectStore(storeName);
@@ -43,7 +49,9 @@ function putEntry(db, storeName, data){
     });
 }
 
-function getEntry(db, storeName, key) {
+export function getEntry(storeName, key) {
+    const db = request.result;
+
     const transaction = db.transaction(storeName, "readonly");
     const store = transaction.objectStore(storeName);
     const rq = store.get(key);
@@ -55,37 +63,64 @@ function getEntry(db, storeName, key) {
     });
 }
 
-function deleteEntry(db, storeName, key) {
+export function deleteEntry(storeName, key) {
+    const db = request.result;
+
     return new Promise((resolve, reject) => {
         const transaction = db.transaction(storeName, "readwrite");
         const store = transaction.objectStore(storeName);
 
-        const request = store.delete(key);
+        const rq = store.delete(key);
 
-        request.onsuccess = () => resolve();
-        request.onerror = () => reject(request.error);
+        rq.onsuccess = () => resolve();
+        rq.onerror = () => reject(rq.error);
 
         transaction.onabort = () => reject(transaction.error);
     });
 }
 
-export function putMC(quizId, answers){
-    const db = request.result;
+// export function putMC(quizId, answers){
+//     const db = request.result;
     
-    putEntry(db, "multiple-choice", 
-                {quiz_id: quizId, 
-                 answers: answers});
-}
+//     putEntry(db, "multiple-choice", 
+//                 {quiz_id: quizId, 
+//                  answers: answers});
+// }
 
 
-export async function getMC(quizId){
-    const db = request.result;
-    const data =  await getEntry(db, "multiple-choice", quizId);
-    if (!data) return null;
-    return data.answers;
-}
+// export async function getMC(quizId){
+//     const db = request.result;
+//     const data =  await getEntry(db, "multiple-choice", quizId);
+//     if (!data) return null;
+//     return data.answers;
+// }
 
-export function deleteMC(quizId){
-    const db = request.result;
-    deleteEntry(db, "multiple-choice", quizId);
-}
+// export function deleteMC(quizId){
+//     const db = request.result;
+//     deleteEntry(db, "multiple-choice", quizId);
+// }
+
+// // 
+
+// export function putFI(quizId, answers){
+//     const db = request.result;
+    
+//     putEntry(db, "fill-in", 
+//                 {quiz_id: quizId, 
+//                  answers: answers});
+// }
+
+
+// export async function getFI(quizId){
+//     const db = request.result;
+//     const data =  await getEntry(db, "fill-in", quizId);
+//     if (!data) return null;
+//     return data.answers;
+// }
+
+// export function deleteFI(quizId){
+//     const db = request.result;
+//     deleteEntry(db, "fill-in", quizId);
+// }
+
+

@@ -6,6 +6,14 @@
 
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+.scroll-margin {
+    scroll-margin-top: var(--space-big);
+}
+
 body{
     /* background-image: url("../images/pattern1.png"); */
     background-position: center;
@@ -132,10 +140,12 @@ main > * {
     width: 80%;
     padding: var(--space-small) var(--space-mid) var(--space-small) var(--space-mid);
 
-    margin-bottom: var(--space-8);
+    /* margin-bottom: var(--space-8); */
 
     border: var(--border);
-    border-radius: var(--border-radius);
+    border-radius: var(--space-2);
+
+    margin-bottom: var(--space-8);
 }
 
 #CONTENT-SUMMARY a {
@@ -144,21 +154,20 @@ main > * {
 }
 
 #CONTENT-SUMMARY h1 {
-    font-size: var(--font-mid);
+    font-size: var(--font-small);
     text-transform: uppercase;
-
-    margin-top: var(--space-small);
-    margin-bottom: var(--space-tiny);
-
-    
 }
 
 #CONTENT-SUMMARY h2 {
-    font-size: var(--font-mid);
+    font-size: var(--font-small);
     margin: 0;
-    margin-top: var(--space-tiny);
-    margin-bottom: var(--space-tiny);
     padding-left: var(--space-small);
+}
+
+#CONTENT-SUMMARY h3{
+    font-size: var(--font-small);
+    margin: 0;
+    padding-left: var(--space-mid);
 }
 
 .article-section{
@@ -538,7 +547,6 @@ quiz ol{
 
     border: none;
 }
-
 
 .fix-box{
     color: var(--clr-font-correct);

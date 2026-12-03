@@ -1,6 +1,6 @@
 import { marked } from "../node_modules/marked/lib/marked.esm.js";
 import { getJson, getComponent, params} from "./main.js"
-import {putMC, getMC, deleteMC} from "./db.js"
+import {putEntry, getEntry, deleteEntry} from "./db.js"
 
 const title = document.getElementById("TITLE");
 const uploadDate = document.getElementById("UPLOAD-DATE");
@@ -9,6 +9,8 @@ const contentSection = document.getElementById("CONTENT");
 const authors = document.getElementById("AUTHORS");
 const desc = document.getElementById("DESC");
 const loadingSection = document.getElementById("LOADING-SECTION");
+
+const contentSummary = document.getElementById("CONTENT-SUMMARY");
 
 // JSON
 const indirectPathJson = await getJson("./indirect_path.json");
@@ -64,10 +66,13 @@ renderer.image = function ({href, title, text}) {
     }>`;
 };
 
+
 // Parse the md to the page
 await renderArticle(mdPath)
     .then(() => {
+        renderArticleSummary();
         loadingSection.classList.add("hidden");
+
     })
     .catch(error => {
         console.error(error);
@@ -142,15 +147,62 @@ async function renderArticle(mdPath){
     contentSection.innerHTML = html;
 }
 
+function renderArticleSummary(){
+    const headings = contentSection.querySelectorAll("h1, h2, h3");
+
+    if (!headings || headings.length === 0) return;
+
+    let headingId = 0;
+
+    headings.forEach(heading => {
+        const sumHeading = heading.cloneNode(true);
+        sumHeading.innerText = "";
+        
+        const a = document.createElement("a");
+        a.innerHTML = heading.innerHTML;
+
+        heading.id = `heading_${headingId}`;
+        heading.classList.add("scroll-margin"); // [note]
+        a.href = `#heading_${headingId}`;
+        headingId += 1;
+        
+        sumHeading.appendChild(a);
+        contentSummary.appendChild(sumHeading);
+    });
+
+    contentSummary.classList.remove("hidden");
+
+    return;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+////////// MULTIPLE CHOICE QUIZZES //////////
+
 function saveMultipleChoices(quizId, answers) {
     // putMC(answers);
     // console.log(quizId, answers);
 
-    console.log("saving", answers);
+    // console.log("saving", answers);
     const articleId = params.get("ip");
-    putMC(`${articleId}_${quizId}`, answers)
-
+    putEntry("multiple-choice",
+            {
+                'quiz_id': `${articleId}_${quizId}`,
+                'answers': answers
+            });
 }
+
+
 
 async function loadSavedMultipleChoices(quiz){
 
@@ -159,11 +211,14 @@ async function loadSavedMultipleChoices(quiz){
 
     // console.log(`${articleId}_${quizId}`)
     const quizId = quiz.dataset.quizId;
-    const userAnswers = await getMC(`${articleId}_${quizId}`);
+    const data = await getEntry("multiple-choice",`${articleId}_${quizId}`);
+    if (!data) return false;
+
+    const userAnswers = data.answers;
+
+    // console.log("MC", userAnswers);
 
     if (!userAnswers) return false;
-
-    // console.log("loaded", userAnswers);
 
     const questions = quiz.querySelectorAll("fieldset");
 
@@ -237,10 +292,10 @@ function resetMultipleChoices(quiz){
     const quizId = quiz.dataset.quizId;
     const articleId = params.get("ip");
 
-    deleteMC(`${articleId}_${quizId}`);
+    deleteEntry("multiple-choice", `${articleId}_${quizId}`);
 }
 
-async function renderMultipleChoices() {
+async function renderMultipleChoice() {
     const quizzes = contentSection.querySelectorAll("quiz");
 
     if (quizzes === null) return;
@@ -335,47 +390,42 @@ async function renderMultipleChoices() {
 
 //========== FILL QUiZZES ==========//
 
-function saveFillAnswer(quizBlockId, userAnswers){
-
-    let string = "";
-    
-    userAnswers.forEach(answer => {
-        string += answer + ";";
-    });
-
-    localStorage.setItem(`fill-quiz${quizBlockId}`);
+function getFillDBQuizId(quizId){
+    const articleId = params.get("ip");
+    return `${articleId}_${quizId}`;
 }
 
-function loadFillQuizzes(questions, quizBlockId){
-    const string = localStorage.getItem(`fill-quiz${quizBlockId}`);
+function saveFillQuiz(quizId, userAnswers){
+    // console.log(userAnswers);
+    putEntry("fill-in",
+            {
+                'quiz_id': getFillDBQuizId(quizId),
+                'answers': userAnswers
+            });
+}
 
-    const userAnswers = "";
+async function loadFillQuizzes(questions, quizBlockId){
+    const data = await getEntry("fill-in",getFillDBQuizId(quizBlockId));
+
+    if (!data) return false;
+
+    const userAnswers = data.answers;
+
+    if (!userAnswers) return false;
+
+    const answers = userAnswers.split(";;");
 
     questions.forEach((question, questionId) => {
 
         const input = question.querySelector(".fill-in-box");
 
-        const answer = input.value;
-        // add refine
-
-        if (answer == answers[questionId]){
-            question.classList.add("correctOption");
-        }
-        else if (answer === ""){
-            question.classList.add("incorrectOption");
-        }
-        else{
-            question.classList.add("incorrectOption");
-            input.value = answers[questionId];
-        }
-
-        input.disabled = true;
-
-        // input.classList.add("chosen");
+        input.value = answers[questionId];
     });
+
+    return true;
 }   
 
-function resetFillQuizzes(questions){
+function resetFillQuizzes(questions, quizId){
     questions.forEach((question) =>{
 
         const input = question.querySelector(".fill-in-box");
@@ -392,9 +442,13 @@ function resetFillQuizzes(questions){
         input.disabled = false;
 
     });
+
+    deleteEntry("fill-in", getFillDBQuizId(quizId));
 }
 
-function submitFillQuizzes(questions, answers){
+function submitFillQuizzes(quizId, questions, answers, save=true){
+
+    let userAnswers = "";
 
     questions.forEach((question, questionId) => {
 
@@ -402,6 +456,8 @@ function submitFillQuizzes(questions, answers){
         const answer = input.value.replace(/\s+/g, ' ').trim();
 
         const fixBox = question.querySelector(".fix-box");
+
+        userAnswers += answer + ';;';
 
         //  fix later for white space
         if (answers[questionId].split(" | ").includes(answer)){
@@ -414,14 +470,14 @@ function submitFillQuizzes(questions, answers){
         input.value = answer;
         input.disabled = true;
     });
-}
 
-let GLOBAL_QUIZ_ID = 0;
+    saveFillQuiz(quizId, userAnswers);
+}
 
 function renderFillQuizzes(){
     const quizBlocks = document.querySelectorAll("fill-quiz");
 
-    quizBlocks.forEach((quizBlock, quizId) => {
+    quizBlocks.forEach(async (quizBlock, quizId) => {
 
         // quizBlocks.dataset["QUIZ_ID"] = GLOBAL_QUIZ_ID;
         // GLOBAL_QUIZ_ID += 1;
@@ -476,19 +532,23 @@ function renderFillQuizzes(){
 
             if (submitButton.classList.contains("disabled-button")) return;
 
-            submitFillQuizzes(questions, answers);
+            submitFillQuizzes(quizId, questions, answers);
 
             submitButton.classList.add("disabled-button");
         });
 
         resetButton.addEventListener("click", () => {
             // console.log("reset");
-            resetFillQuizzes(questions);
+            resetFillQuizzes(questions, quizId);
             submitButton.classList.remove("disabled-button");
         });
 
         quizBlock.appendChild(submitButton);
         quizBlock.appendChild(resetButton);
+
+        if (await loadFillQuizzes(questions, quizId)){
+            submitFillQuizzes(quizId, questions, answers, false);
+        }
 
 
     });
@@ -552,7 +612,7 @@ function renderTFQuizzes(){
     });
 }
 
-renderMultipleChoices();
+renderMultipleChoice();
 renderFillQuizzes();
 renderTFQuizzes();
 
