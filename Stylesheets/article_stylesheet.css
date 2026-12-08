@@ -2,8 +2,6 @@
     --head1-padding: 0rem;
     --para-padding: 2rem;
     --list-padding: 5rem;
-
-
 }
 
 html {
@@ -323,6 +321,7 @@ table{
 
     align-items: center;
     border: 2px solid var(--clr-main);
+    border-radius: 4px;
     font-weight: bold;
 
     padding: var(--space-2);
@@ -383,11 +382,6 @@ quiz input[type="radio"] {
     /* padding: 0.4rem; */
     cursor: pointer;
 }
-
-.quiz-option:has(input:checked){
-    background-color: var(--clr-main-light);
-}
-
 /* was not selected */
 
 quiz .correctOption{
@@ -395,12 +389,17 @@ quiz .correctOption{
 }
 
 /* select the correct answer */
-.quiz-option:has(input:checked).correctOption{
-    background-color: var(--clr-bg-correct);
-    font-weight: bold;
-}
-.quiz-option:has(input:checked).incorrectOption{
-    background-color: var(--clr-bg-incorrect);
+.quiz-option:has(input:checked){
+
+    background-color: var(--clr-main-light);
+    
+    &.correctOption{
+        background-color: var(--clr-bg-correct);
+        font-weight: bold;
+    }
+    &.incorrectOption{
+        background-color: var(--clr-bg-incorrect);
+    }
 }
 
 .optionLetter {
@@ -444,11 +443,17 @@ quiz .correctOption{
     background-color: var(--clr-main-light)
 }
 
+.quiz-zone {
+    background-color: var(--clr-slight-highlight);
+    padding: var(--space-6);
+
+    border-radius: 1rem;
+    border: 1px dashed var(--clr-font);
+}
+
 quiz{
     margin-bottom: 0 !important;
 }
-    
-    
     
 quiz label {
     display: block;
@@ -510,6 +515,10 @@ quiz ol{
     background-color: var(--clr-bg);
 }
 
+.quiz-zone .fill-space {
+    background-color: var(--clr-slight-highlight);
+}
+
 .question-box .fill-in-box {
     field-sizing: content;
     min-width: 100px;
@@ -517,7 +526,6 @@ quiz ol{
     font-size: var(--font-mid);
 
     color: var(--font-clr);
-    background-color: var(--clr-bg);
 
     padding: 4px;
 

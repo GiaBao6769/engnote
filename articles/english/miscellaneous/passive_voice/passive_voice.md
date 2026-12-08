@@ -16,7 +16,7 @@ tags: ["chưa hoàn thành", "chưa có bài tập"]
 
 ## 1. Chức năng của thể bị động
 
-_Thể bị động_ được sử dụng để tập trung diễn tả hành động khi tác nhân gây ra hành động không được biết đến hoặc không quan trọng. 
+_Thể bị động_ là một _thể ngữ pháp (voice)_ được sử dụng để tập trung diễn tả hành động khi tác nhân gây ra hành động không được biết đến hoặc không quan trọng. 
 
 Trong một câu chủ động, chủ ngữ trực tiếp thực hiện hành động.
 
@@ -183,8 +183,10 @@ Lưu ý rằng ta đôi khi cần có giới từ phù hợp để nối động
 <!-- This example contains a analogue in which it can be intepreted as the action of giving is done by the organizers or the funds are raised by the organizers in the passive sentences. -->
 
 
-### Bài tập
 
+<div class="quiz-zone">
+
+### Bài tập
 
 <fill-quiz>
 
@@ -229,6 +231,8 @@ Lưu ý rằng ta đôi khi cần có giới từ phù hợp để nối động
 </details>
 
 </fill-quiz>
+
+</div>
 
 <!-- Add showed to the quiz -->
 
@@ -353,7 +357,7 @@ S(O) + be helped to-V + (by + O(S))
 
 
 
-<quiz>
+<!-- <quiz>
 
 1. We ________ a swimming pool put in this week.
     - A. get
@@ -423,7 +427,7 @@ S(O) + be helped to-V + (by + O(S))
 
 </details>
 
-</quiz>
+</quiz> -->
 
 
 

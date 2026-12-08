@@ -5,6 +5,7 @@ authors: "Gia Bao"
 upload-date: 27/10/2026
 update-date: 27/10/2026
 thumbnail: "./images/comparative_thumbnail.png"
+id: "comparative"
 ---
 
 ![](./../../../images/comparative_thumbnail.png)
@@ -102,7 +103,7 @@ Ngoài ra, để so sánh trực tiếp hai đối tượng, ta sử dụng _tha
 - This method is _less efficient_ than the old one.
 		
 
-## Bài tập
+<div class="quiz-zone">
 
 <fill-quiz>
 
@@ -125,6 +126,8 @@ Ngoài ra, để so sánh trực tiếp hai đối tượng, ta sử dụng _tha
 </details>
 
 </fill-quiz>
+
+</div>
 
 # 3. SO SÁNH HƠN CỦA TRẠNG TỪ
 
@@ -189,11 +192,84 @@ Ngoài ra, để so sánh trực tiếp hai đối tượng, ta sử dụng _tha
 - I performed _worse_ today than I did last time.<br>_(Hôm nay tôi thể hiện kém hơn lần trước.)_
 
 
+# 4. CÁC CẤU TRÚC SO SÁNH MỞ RỘNG
+
+<!-- Mở rộng thêm với danh từ -->
+
+## 4.3. Cấu trúc so sánh nhấn mạnh
+
+Cấu trúc so sánh nhấn mạnh thể hiện sự thay đổi dần theo thời gian, được thể hiện thông qua sự lặp lại của từ so sánh.
+
+Nếu từ so sánh là _tính từ ngắn_ hoặc _trạng từ ngắn_, ta lặp lại tính từ hoặc trạng từ đó.
+
+<center><div class="text-box">
+
+comparative + _and_ + comparative
+
+</div></center>
+
+
+
+Nếu từ so sánh là _tính từ dài_ hoặc _trạng từ dài_, ta lặp lại trạng từ so sánh _more_ hoặc _less_.
+
+<center><div class="text-box">
+
+_more and more_ + comparative
+
+_less and less_ + comparative
+
+</div></center>
+
+- Inflation has made everything more and more expensive.
+
+
+
+
+<!-- Nếu _more_ hoặc _less_ là _lượng từ_ được sử dụng làm _định từ_ cho danh từ, ta có thể lặp lại _more_ hoặc _less_ để nhấn mạnh về số lượng.
+
+<center><div class="word-box">
+
+_more and more_ + comparative
+
+_less and less_ + comparative
+
+</div></center>
+
+
+- More and more people are working remotely.
+
+- As their family grew, she had less and less time to write. -->
+
+
+## 4.2. Cấu trúc so sánh kép (double comparative)
+
+_Cấu trúc so sánh kép_ được dùng để nhấn mạnh quan hệ nguyên nhân – kết quả hoặc sự phát triển song song. 
+
+<center><div class="word-box">
+
+_The_ + comparative<sub>1</sub> + S<sub>1</sub> + V<sub>1</sub>, _the_ comparative<sub>2</sub> + S<sub>2</sub> + V<sub>2</sub>
+
+</div></center>
+
+Trong đó:
+
+- _comparative_ là tính từ hoặc trạng từ so sánh
+- _S_ là chủ ngữ
+- _V_ là động từ thích hợp với từ so sánh
+
+Ví dụ:
+
+- The harder you study, the better your results will be.
+
+- The faster she drives, the more nervous I become.
+
+- The more complicated the problem is, the more slowly I work.
+
+- The more you read, the more you learn. <!--  -->
 
 
 <!-- III.	CẤU TRÚC SO SÁNH KÉP
 
-	Cấu trúc so sánh kép (double comparative structures) được dùng để nhấn mạnh quan hệ nguyên nhân – kết quả hoặc sự phát triển song song. Cấu trúc có dạng:
 
 The Adj/Adv (dạng so sánh hơn) + S + V, the Adj/Adv (dạng so sánh hơn) + S + V.
 
@@ -203,12 +279,14 @@ The Adj/Adv (dạng so sánh hơn) + S + V, the Adj/Adv (dạng so sánh hơn) +
 - The more complicated the problem is, the more slowly I work. 
 
 
-
+- The better it tastes
 
 
 
 
 Giải thích thêm về thuật ngữ dành cho tính từ ngắn và tính từ dài
 
+
+more and less for nouns
 
 -->

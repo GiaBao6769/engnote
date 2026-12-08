@@ -50,9 +50,8 @@
         "paths":
         [
             { "type": "indirect-path", "path": "passive_voice" },
-
-            "english/miscellaneous/comparative.md",
-            "english/miscellaneous/superlative.md",
+            {"type": "indirect-path", "path": "comparative"},
+            {"type": "indirect-path", "path": "superlative"},
 
             "english/miscellaneous/inversion.md",
             { "type": "indirect-path", "path": "irregular_verbs_table" }
@@ -90,10 +89,28 @@
             "hidden/dia_ly.md",
             "hidden/lich_su_12_giua_ki_I.md",
             "IT/ly_thuyet.md",
+            "IT/TH_12FCS.md",
             "IT/csdl.md"
 
         ]
     }
+],
+
+
+"problems":
+[
+
+    
+    {
+        "name": "Bài tập thử nghiệm",
+        "type": "group",
+
+        "paths":
+        [
+            "english/test/test.md"
+        ]
+    }
+
 ]
 
 }

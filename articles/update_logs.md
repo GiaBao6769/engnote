@@ -5,6 +5,8 @@ upload-date: "15/11/2026"
 update-date: "22/11/2026"
 ---
 
+- [08/12/2026] Bổ sung cấu trúc mở rộng [_So sánh hơn_](article.html?ip=comparative)
+
 - [21/11/2026] Thêm bài viết gian dỡ [_Thể bị động (Passive Voie)_](article.html?ip=passive_voice)
 
 - [19/11/2026] Thêm bài viết gian dỡ [_Đảo ngữ (Inversion)_](article.html?p=english/miscellaneous/inversion.md)

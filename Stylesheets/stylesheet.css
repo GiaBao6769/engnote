@@ -61,6 +61,8 @@ body.lightmode{
     --clr-main-light: rgb(215, 229, 255);
     --clr-silent: rgb(104, 101, 137);
 
+    --clr-slight-highlight: rgb(236, 236, 236);
+
     --border: 4px solid var(--clr-main);
     --border-radius: var(--space-small);
 
@@ -80,6 +82,8 @@ body.darkmode{
 
     --clr-main-light: rgb(18, 92, 123);
     --clr-silent: rgb(182, 186, 190);
+
+    --clr-slight-highlight: rgb(54, 54, 54);
 
     --border: 4px solid var(--clr-main);
     --border-radius: var(--space-small);
@@ -132,7 +136,7 @@ body{
     align-items: center;
 }
 
-#NAVBAR img{
+#NAV-LOGO {
     height: var(--space-mid);
     border-radius: 100%;
     margin-top: var(--space-tiny);
@@ -143,27 +147,43 @@ body{
 #NAVBAR ul{
     display: flex;
 
-    /* justify-content: space-evenly; */
+    flex: 1;
+    
+    justify-content: space-evenly;
+    /* background-color: red; */
 }
 
 #NAVBAR ul li{
     list-style: none;
-    padding: var(--space-small);
-    /* border-radius: 25%; */
-    /* width: calc(100vw/4); */
+}
 
-    text-align: center;
+.nav-appendix{
+    color: var(--clr-font);
+    text-decoration: none;
+    font-size: var(--font-mid);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-appendix p {
+    font-size: 1.6rem;
+}
+
+.nav-icon {
+    height: 2.4rem;
+    border-radius: 0;
+}
+
+body.darkmode .nav-icon {
+    filter: brightness(0) invert(1);
 }
 
 #NAVBAR ul li:hover{
     text-decoration: underline;
 }
 
-#NAVBAR ul li a{
-    color: var(--clr-font);
-    text-decoration: none;
-    font-size: var(--font-mid);
-}
+
 
 #MODE-TOGGLE-BUTTON {
     border-radius: 50%;

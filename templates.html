@@ -52,15 +52,28 @@
 <template id="NAVBAR-TEMP">
 
     <nav id="NAVBAR">
-        <a href="./articles.html"><img src="images/logo.jpg"></a>
+        <a href="./articles.html"><img id = "NAV-LOGO" src="images/logo.jpg"></a>
+
         <ul>
-            <li><a href="./articles.html">Trang chủ</a></li>
-            <li><a href="./articles.html">Bài viết</a></li>
-            <li><a href="./articles.html">Bài tập</a></li>
+            <li><a href="./articles.html" class="nav-appendix">
+                <img class="nav-icon" src="images/SVG/home.svg">
+                <p>Trang chủ</p>
+            </a></li>
+
+            <li><a href="./articles.html" class="nav-appendix">
+                <img class="nav-icon" src="images/SVG/open_book.svg">
+                <p>Bài viết</p>
+            </a></li>
+
+            <li><a href="./articles.html?c=problems" class="nav-appendix">
+                <img class="nav-icon" src="images/SVG/sheet_list.svg">
+                <p>Bài tập</p>
+            </a></li>
         </ul>
+
         <button id="MODE-TOGGLE-BUTTON">
-            <img id="SUN-ICON" class="mode-icon" src="SVG/sun.svg" alt="light">
-            <img id="MOON-ICON" class="mode-icon hidden" src="SVG/moon.svg" alt="dark">
+            <img id="SUN-ICON" class="mode-icon" src="images/SVG/sun.svg" alt="light">
+            <img id="MOON-ICON" class="mode-icon hidden" src="images/SVG/moon.svg" alt="dark">
         </button>
     </nav>
 
@@ -72,8 +85,8 @@
         <a href="#"><img src="images/logo.jpg"></a>
 
         <button id="MODE-TOGGLE-BUTTON">
-            <img id="SUN-ICON" class="mode-icon" src="SVG/sun.svg" alt="light">
-            <img id="MOON-ICON" class="mode-icon hidden" src="SVG/moon.svg" alt="dark">
+            <img id="SUN-ICON" class="mode-icon" src="images/SVG/sun.svg" alt="light">
+            <img id="MOON-ICON" class="mode-icon hidden" src="images/SVG/moon.svg" alt="dark">
         </button>
     </nav>
 
@@ -97,9 +110,28 @@
             <h1>Navigation</h1>
             
             <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="articles.html">Articles</a></li>
-                <li><a href="articles.html">About</a></li>
+                <li><a href="index.html">
+                    <img class="mode-icon" src="images/SVG/open_book.svg">
+                    
+                    Home
+
+
+                </a></li>
+                
+                <li><a href="articles.html">
+                    <img class="mode-icon" src="images/SVG/open_book.svg">
+
+                    Articles
+                    
+                </a></li>
+                
+                <li><a href="articles.html">
+                    <img class="mode-icon" src="images/SVG/open_book.svg">
+                    
+                    About
+
+
+                </a></li>
             </ul>
 
         </div>

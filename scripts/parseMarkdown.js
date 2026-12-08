@@ -3,6 +3,7 @@ import { getJson, getComponent, params} from "./main.js"
 import {putEntry, getEntry, deleteEntry} from "./db.js"
 
 const title = document.getElementById("TITLE");
+const dates = document.getElementById("DATES");
 const uploadDate = document.getElementById("UPLOAD-DATE");
 const updateDate = document.getElementById("UPDATE-DATE");
 const contentSection = document.getElementById("CONTENT");
@@ -66,9 +67,10 @@ renderer.image = function ({href, title, text}) {
     }>`;
 };
 
+const [metadata, content] = await processMd(mdPath)
 
 // Parse the md to the page
-await renderArticle(mdPath)
+await renderArticle(metadata, content)
     .then(() => {
         renderArticleSummary();
         loadingSection.classList.add("hidden");
@@ -119,15 +121,18 @@ async function processMd(mdPath){
 }
 
 
-async function renderArticle(mdPath){
-
-    const [metadata, content] = await processMd(mdPath);
+async function renderArticle(metadata, content){
 
     // console.log(metadata);
     document.title = metadata["title"] ?? "N/A";
     title.innerText = metadata["title"] ?? "N/A";
-    uploadDate.innerText = metadata["upload-date"] ?? "N/A";
-    updateDate.innerText = metadata["update-date"] ?? "N/A";
+
+    if (metadata["type"] != "test"){
+        uploadDate.innerText = metadata["upload-date"] ?? "N/A";
+        updateDate.innerText = metadata["update-date"] ?? "N/A";
+        dates.classList.remove("hidden");
+    }
+
 
     // if (metadata["description"]){
     //     desc.innerText = metadata["description"];
@@ -148,7 +153,7 @@ async function renderArticle(mdPath){
 }
 
 function renderArticleSummary(){
-    const headings = contentSection.querySelectorAll("h1, h2, h3");
+    const headings = contentSection.querySelectorAll(":scope > h1, h2, h3");
 
     if (!headings || headings.length === 0) return;
 
@@ -171,8 +176,6 @@ function renderArticleSummary(){
     });
 
     contentSummary.classList.remove("hidden");
-
-    return;
 }
 
 
@@ -189,15 +192,25 @@ function renderArticleSummary(){
 
 ////////// MULTIPLE CHOICE QUIZZES //////////
 
+function getMCDBQuizId(quizId){
+    const articleId = params.get("ip") || metadata["id"];
+    return `${articleId}_${quizId}`;
+}
+
+function getFillDBQuizId(quizId){
+    const articleId = params.get("ip") || metadata["id"];
+    return `${articleId}_${quizId}`;
+}
+
+
 function saveMultipleChoices(quizId, answers) {
     // putMC(answers);
     // console.log(quizId, answers);
 
     // console.log("saving", answers);
-    const articleId = params.get("ip");
     putEntry("multiple-choice",
             {
-                'quiz_id': `${articleId}_${quizId}`,
+                'quiz_id': getMCDBQuizId(quizId),
                 'answers': answers
             });
 }
@@ -205,13 +218,10 @@ function saveMultipleChoices(quizId, answers) {
 
 
 async function loadSavedMultipleChoices(quiz){
-
-    // console.log("loading");
-    const articleId = params.get("ip");
-
-    // console.log(`${articleId}_${quizId}`)
+    
     const quizId = quiz.dataset.quizId;
-    const data = await getEntry("multiple-choice",`${articleId}_${quizId}`);
+    const data = await getEntry("multiple-choice", getMCDBQuizId(quizId));
+
     if (!data) return false;
 
     const userAnswers = data.answers;
@@ -290,9 +300,7 @@ function resetMultipleChoices(quiz){
         });
 
     const quizId = quiz.dataset.quizId;
-    const articleId = params.get("ip");
-
-    deleteEntry("multiple-choice", `${articleId}_${quizId}`);
+    deleteEntry("multiple-choice", getMCDBQuizId(quizId));
 }
 
 async function renderMultipleChoice() {
@@ -389,11 +397,6 @@ async function renderMultipleChoice() {
 
 
 //========== FILL QUiZZES ==========//
-
-function getFillDBQuizId(quizId){
-    const articleId = params.get("ip");
-    return `${articleId}_${quizId}`;
-}
 
 function saveFillQuiz(quizId, userAnswers){
     // console.log(userAnswers);

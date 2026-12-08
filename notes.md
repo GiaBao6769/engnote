@@ -1,5 +1,16 @@
 Thì (tense) - thái (voice) - thức (mood)
 
+
+db.js:55 Uncaught (in promise) InvalidStateError: Failed to read the 'result' property from 'IDBRequest': The request has not finished.
+    at getEntry (db.js:55:24)
+    at loadSavedMultipleChoices (parseMarkdown.js:214:24)
+    at parseMarkdown.js:381:19
+    at NodeList.forEach (<anonymous>)
+    at renderMultipleChoice (parseMarkdown.js:304:13)
+    at parseMarkdown.js:615:1
+
+    
+
 ### Thứ tự đại từ
 
 I, you, he, she, it, we, they
@@ -104,15 +115,15 @@ maybe put the preposition signals to a separated article and only refer to it as
 
 - define color for button
 
-- put 'params' to a export script
+- put 'params' to a export script [x]
 
-- overhaul articles.json structure
+- overhaul articles.json structure [x]
 
 - change the way to store authors from splitting ',' to lists
 
 - add padding to h3
 
-- change font
+- change font [x]
 
 - add an example div that only show, say, 3 examples at once, user can expand it to see more
 

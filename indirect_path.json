@@ -15,5 +15,8 @@
     "irregular_verbs_table": "english/miscellaneous/irregular_verbs_table.md",
     "template": "template.md",
 
+    "comparative": "english/miscellaneous/comparative.md",
+    "superlative": "english/miscellaneous/superlative.md",
+
     "school_vocabulary": "english/vocabulary/school.md"
 }
