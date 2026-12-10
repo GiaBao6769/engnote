@@ -1,16 +1,6 @@
 Thì (tense) - thái (voice) - thức (mood)
 
 
-db.js:55 Uncaught (in promise) InvalidStateError: Failed to read the 'result' property from 'IDBRequest': The request has not finished.
-    at getEntry (db.js:55:24)
-    at loadSavedMultipleChoices (parseMarkdown.js:214:24)
-    at parseMarkdown.js:381:19
-    at NodeList.forEach (<anonymous>)
-    at renderMultipleChoice (parseMarkdown.js:304:13)
-    at parseMarkdown.js:615:1
-
-    
-
 ### Thứ tự đại từ
 
 I, you, he, she, it, we, they
@@ -43,6 +33,8 @@ Capitalize the first letter in the paranthesis if the word/phrase it indicate is
 # TO-DO LIST
 
 ## Articles
+
+- requirements for examples in articles: including different tenses; indicative, negative and arrogative; different subjects and pronouns; modal verbs and auxiliary verbs
 
 - other - another - others - the other(s)
 
@@ -104,6 +96,13 @@ fix "at noon / at dawn / at sunrise / at sunset / at dusk / at daybreak" in pres
 maybe put the preposition signals to a separated article and only refer to it as prepositions and persition phrases refering to the past/present
 
 - các động từ không thể chia ở dạng _phân từ hiện tại_
+
+### Unify
+
+- The name for the structure "It be adj that"
+    - subjunctive moood
+
+
 
 ## Coding
 

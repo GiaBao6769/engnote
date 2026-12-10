@@ -1,8 +1,9 @@
 ---
 title: "Danh sách các cập nhật"
+thumbnail: "images/update_thumbnail.png"
 
 upload-date: "15/11/2026"
-update-date: "22/11/2026"
+update-date: "10w/12/2026"
 ---
 
 - [08/12/2026] Bổ sung cấu trúc mở rộng [_So sánh hơn_](article.html?ip=comparative)

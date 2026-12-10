@@ -117,6 +117,7 @@ Giải thích:
 - **Quá khứ:** Nuối tiếc về một sự việc đã xảy ra hoặc không xảy ra trong quá khứ.
 - **Tương lai:** Mong muốn một sự việc hoặc hành vi thay đổi trong tương lai.
 
+
 ### **3.2. Cấu trúc câu điều kiện**
 
 Thức giả định thường xuất hiện trong câu điều kiện loại 2 và loại 3, nhằm diễn đạt những tình huống không có thật hoặc trái với thực tế.
@@ -137,6 +138,8 @@ Ví dụ:
 
 \- If he had known the truth, he would have acted differently. (Nếu anh ấy biết sự thật, anh ấy đã hành động khác đi.)
 
+
+
 ### **3.3. Cấu trúc với As if / As though**
 
 *As if* và *as though* là các liên từ phụ thuộc, được sử dụng để giới thiệu mệnh đề diễn đạt một tình huống có vẻ như đúng hoặc mang tính giả định.
@@ -145,6 +148,8 @@ Ví dụ:
 
 - He behaves as if he were the owner. (Anh ta cư xử như thể mình là chủ sở hữu.)
 - She looked as though she had seen a ghost. (Cô ấy trông như thể vừa nhìn thấy ma.)
+
+
 
 ### **3.4. Các cấu trúc cố định**
 
@@ -157,6 +162,14 @@ Một số cách diễn đạt cố định trong tiếng Anh vẫn bảo tồn 
 | Heaven forbid!      | Cầu trời đừng để điều đó xảy ra!  |
 | Be that as it may.  | Dù sự việc có như thế nào đi nữa. |
 | So be it.           | Cứ như vậy đi.                    |
+
+
+
+
+
+
+
+
 
 ## **4. Phân biệt Subjunctive, Indicative và Imperative**
 

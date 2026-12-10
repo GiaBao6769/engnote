@@ -95,13 +95,23 @@ async function addGroup(group, parentDiv){
 
         // temporary check for normal paths
         if (typeof obj === "string"){
-            const card = await createCard(obj);
-            parentDiv.appendChild(card);
+            try{
+                const card = await createCard(obj);
+                parentDiv.appendChild(card);
+            }
+            catch (err) {
+                console.error(err);
+            }
         }
 
         else if (obj["type"] == "indirect-path"){
-            const card = await createCard(obj["path"], true);
-            parentDiv.appendChild(card);
+            try{
+                const card = await createCard(obj["path"], true);
+                parentDiv.appendChild(card);
+            }
+            catch (err) {
+                console.log(err);
+            }
         }
 
     }

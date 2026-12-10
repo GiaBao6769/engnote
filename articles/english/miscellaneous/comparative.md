@@ -245,7 +245,7 @@ _less and less_ + comparative
 
 _Cấu trúc so sánh kép_ được dùng để nhấn mạnh quan hệ nguyên nhân – kết quả hoặc sự phát triển song song. 
 
-<center><div class="word-box">
+<center><div class="text-box">
 
 _The_ + comparative<sub>1</sub> + S<sub>1</sub> + V<sub>1</sub>, _the_ comparative<sub>2</sub> + S<sub>2</sub> + V<sub>2</sub>
 

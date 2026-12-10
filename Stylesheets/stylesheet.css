@@ -150,6 +150,8 @@ body{
     flex: 1;
     
     justify-content: space-evenly;
+
+    gap: var(--space-4);
     /* background-color: red; */
 }
 
@@ -176,7 +178,7 @@ body{
 }
 
 body.darkmode .nav-icon {
-    filter: brightness(0) invert(1);
+    filter: brightness(0) invert(0.8);
 }
 
 #NAVBAR ul li:hover{

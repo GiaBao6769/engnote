@@ -99,7 +99,7 @@ __Gió Tín phong__
 
 <summary>Bản đồ các vùng ở Việt Nam</summary>
 
-![](./images/folder/ban_do_cac_vung_Viet_Nam.png)
+![](./../../images/folder/ban_do_cac_vung_Viet_Nam.png)
 
 </details>
 
