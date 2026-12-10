@@ -3,7 +3,7 @@ title: "So sánh hơn\n(Comparative)"
 description: "Cấu trúc được sử dụng để so sánh sự hơn kém của hai đối tượng."
 authors: "Gia Bao"
 upload-date: 27/10/2026
-update-date: 27/10/2026
+update-date: 08/12/2026
 thumbnail: "./images/comparative_thumbnail.png"
 id: "comparative"
 ---

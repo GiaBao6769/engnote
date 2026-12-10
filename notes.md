@@ -129,9 +129,15 @@ maybe put the preposition signals to a separated article and only refer to it as
 
 - improve web performance
 
+- create a custom handbook with the same frame. For example, with the frame with 3 sections A, B, C, every page created with that frame wil have that 3 sections.
+
+- create saved records for exercises
+
+
+
 ## Design
 
-- Multiple page icons for each section (all articles, article, home, etc.)
+- Multiple page icons for each section (all articles, article, home, etc.) [x]
 
 
 # NEED IMPROVEMENT;
@@ -157,6 +163,13 @@ where:
 - \(O\) = object
 - \(C\) = complement
 - \(A\) = adjunct
+
+### exercises:
+
+- progress bar in the article card
+- timer
+- auto save
+- save unsubmitted answers in IndexedDB
 
 ## Defination search
 

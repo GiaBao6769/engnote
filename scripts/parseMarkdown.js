@@ -465,6 +465,7 @@ function submitFillQuizzes(quizId, questions, answers, save=true){
         //  fix later for white space
         if (answers[questionId].split(" | ").includes(answer)){
             question.classList.add("correctOption");
+            fixBox.textContent = `(${answers[questionId]})`;
         }
         else{
             question.classList.add("incorrectOption");

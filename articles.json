@@ -74,23 +74,54 @@
 
 [
     {
-        "name": "Hidden",
+        "name": "Testing Templates",
         "type": "group",
 
-        "paths": 
-        [
+        "paths": [
             { "type": "indirect-path", "path": "template" },
-            "tftemp.md",
-            "english/miscellaneous/grammar.md",
-            "english/phrase-clause-sentence/phrase.md",
-            "english/phrase-clause-sentence/relative_clause.md",
-            "english/vocabulary/statistic_report.md",
-            "hidden/gdqp.md",
-            "hidden/dia_ly.md",
-            "hidden/lich_su_12_giua_ki_I.md",
+            "tftemp.md"
+        ]
+    },
+
+    {
+        "name": "Lý Thuyết Chuyên Tin",
+        "type": "group",
+
+        "paths": [
             "IT/ly_thuyet.md",
             "IT/TH_12FCS.md",
             "IT/csdl.md"
+        ]
+
+    },
+
+    {
+        "name": "Unpublished Articles",
+        "paths": 
+        [
+            "english/phrase-clause-sentence/phrase.md",
+            "english/phrase-clause-sentence/relative_clause.md",
+            "english/miscellaneous/grammar.md",
+
+            "english/vocabulary/statistic_report.md",
+            "articles/english/vocabulary/IELTS/IELTS_task1.md",
+            "articles/english/vocabulary/IELTS/task2_education.md",
+            "articles/english/vocabulary/IELTS/task2_environment.md",
+            "articles/english/vocabulary/IELTS/task2_medical.md",
+            "articles/english/vocabulary/IELTS/task2_technology_science.md"
+        ]
+    },
+    
+    {
+        "name": "Miscellaneous",
+        "type": "group",
+        
+        "paths": 
+        [
+
+            "hidden/gdqp.md",
+            "hidden/dia_ly.md",
+            "hidden/lich_su_12_giua_ki_I.md"
 
         ]
     }

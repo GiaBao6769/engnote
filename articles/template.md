@@ -57,7 +57,7 @@ I can help you draft the exact syntax you need.
 
  ## 1. Multiple choices
 
- <quiz data-ver='1'>
+ <quiz data-quizVersion='1'>
  
  1. This is the first question
 	- A. Choices 1 (correct)
