@@ -102,10 +102,10 @@ thumbnail: ""
 
 18. Khu vực nào sau đây ở nước ta **không** thích hợp cho nuôi trồng thỷ sản nước lợ?
 
-    - Ô trũng ở đồng bằng
-    - Bãi triều
-    - Đầm phá
-    - Rừng ngập mặn
+    - A. Ô trũng ở đồng bằng
+    - B. Bãi triều
+    - C. Đầm phá
+    - D. Rừng ngập mặn
 
 19. Phát biểu nào sau đây không đúng về sản xuất thủy sản của nước ta hiện nay?
 

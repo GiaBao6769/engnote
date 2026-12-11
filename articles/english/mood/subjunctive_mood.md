@@ -2,7 +2,7 @@
 title: "Thức giả định (Subjunctive mood)"
 description: ""
 authors: "Gia Bao"
-upload-date: "/12/2026"
+upload-date: "12/12/2026"
 update-date: "12/12/2026"
 type: ""
 id: "subjunctive_mood"

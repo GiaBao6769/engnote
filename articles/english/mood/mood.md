@@ -2,7 +2,7 @@
 title: "Giới thiệu về Thức\n(Mood)"
 description: ""
 authors: "Gia Bao"
-upload-date: "20/11/2026"
+upload-date: 10/12/2026"
 update-date: "11/12/2026"
 thumbnail: ""
 ---
