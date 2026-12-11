@@ -44,6 +44,17 @@
     },
 
     {
+        "name": "Thức (Voice)",
+        "type": "group",
+
+        "paths": 
+        [
+            {"type": "indirect-path", "path": "mood"},
+            {"type": "indirect-path", "path": "subjunctive_mood"}
+        ]
+    },
+
+    {
         "name": "miscellaneous",
         "type": "group",
 
@@ -100,7 +111,7 @@
         "paths": 
         [
             "english/phrase-clause-sentence/phrase.md",
-            "english/phrase-clause-sentence/relative_clause.md",
+            "english/phrase-clause-sentence/relative_clause/relative_clause.en.md",
             "english/miscellaneous/grammar.md",
 
             "english/vocabulary/statistic_report.md",
@@ -121,7 +132,8 @@
 
             "hidden/gdqp.md",
             "hidden/dia_ly.md",
-            "hidden/lich_su_12_giua_ki_I.md"
+            "hidden/lich_su_12_giua_ki_I.md",
+            "hidden/dia_ly_12_lamNghiepThuySan_TracNghiem.md"
 
         ]
     }

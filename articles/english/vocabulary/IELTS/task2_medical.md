@@ -1,6 +1,6 @@
 ---
 title: "IELTS Writing Task 2 – Health and Healthcare Vocabulary and Collocations"
-thumbnail: "./../../../../images/vocabulary_thumbnail.png"
+thumbnail: "./images/vocabulary_thumbnail.png"
 ---
 
 

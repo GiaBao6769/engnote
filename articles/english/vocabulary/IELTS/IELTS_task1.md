@@ -1,6 +1,6 @@
 ---
 title: IELTS Writing Task 1 — Vocabulary & Expressions
-thumbnail: "./../../../../images/vocabulary_thumbnail.png"
+thumbnail: "./images/vocabulary_thumbnail.png"
 ---
  
  

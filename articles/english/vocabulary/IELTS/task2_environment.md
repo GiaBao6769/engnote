@@ -1,6 +1,6 @@
 ---
 title: IELTS Writing Task 2 - Environment Vocabulary and Collocations
-thumbnail: "./../../../../images/vocabulary_thumbnail.png"
+thumbnail: "./images/vocabulary_thumbnail.png"
 ---
 
 ## 1. The Natural Environment and Ecosystems

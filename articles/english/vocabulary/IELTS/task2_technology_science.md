@@ -1,6 +1,6 @@
 ---
 title: "IELTS Writing Task 2 – Technology and Science Vocabulary and Collocations"
-thumbnail: "./../../../../images/vocabulary_thumbnail.png"
+thumbnail: "./images/vocabulary_thumbnail.png"
 ---
 
 # 1. General Technology and Scientific Development

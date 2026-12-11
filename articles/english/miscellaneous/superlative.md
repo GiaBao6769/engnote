@@ -10,7 +10,7 @@ thumbnail: "./images/superlative_thumbnail.png"
 ![](./../../../images/superlative_thumbnail.png)
 
 
-Bài viết này được viết dựa trên các định nghĩa được viết ở bài [_So sánh hơn_](article.html?p=english/miscellaneous/comparative.md).
+Bài viết này được viết dựa trên các định nghĩa được viết ở bài [_So sánh hơn_](article.html?ip=comparative).
 
 # I. GIỚI THIỆU VỀ CẤU TRÚC SO SÁNH NHẤT
 
