@@ -39,7 +39,8 @@
         [
             "english/miscellaneous/introduction_to_word_classes.md",
             "english/miscellaneous/gerund.md",
-            "english/phrase-clause-sentence/clause.md"
+            "english/phrase-clause-sentence/clause.md",
+            {"type": "indirect-path", "path": "relative_clause"}
         ]
     },
 
@@ -81,9 +82,7 @@
     }
 ],
 
-"hidden":
-
-[
+"hidden": [
     {
         "name": "Testing Templates",
         "type": "group",
@@ -140,8 +139,7 @@
 ],
 
 
-"problems":
-[
+"problems": [
 
     
     {

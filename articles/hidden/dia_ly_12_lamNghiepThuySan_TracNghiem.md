@@ -35,7 +35,7 @@ thumbnail: ""
     - A. 4.
     - B. 5.
     - C. 3.
-    - D. 6
+    - D. 6.
 
 6. Hoạt động nuôi trồng thủy sản của nước ta hiện nay
 

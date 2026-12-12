@@ -6,6 +6,8 @@ upload-date: "15/11/2026"
 update-date: "10w/12/2026"
 ---
 
+- [12/12/2026] Thêm bài viết [Mệnh đề quan hệ\n(Relative clause)](article.html?ip=relative_clause)
+
 - [11/12/2026] Thêm bài viết gian dỡ [Giới thiệu về thức (Mood)](article.html?ip=mood) và [Thức giả định (Subjunctive mood)](article.html?ip=subjunctive_mood).
 
 - [08/12/2026] Bổ sung cấu trúc mở rộng [_So sánh hơn_](article.html?ip=comparative).

@@ -9,9 +9,19 @@ id: "relative_clause.vn"
 thumbnail: ""
 ---
 
+<!-- 
+
+Kiến thức cần nhớ
+
+- mệnh đề
+
+check if relative clause can just modify a noun
+
+ -->
+
 # I. GIỚI THIỆU VỀ MỆNH ĐỀ QUAN HỆ
 
-_Mệnh đề quan hệ_ là _mệnh đề_ được sử dụng để cung cấp thông tin cho một người hoặc vật nhằm tránh lặp lại thông tin trong một mệnh đề hoặc câu mới.
+_Mệnh đề quan hệ_ được sử dụng để cung cấp thông tin cho một người hoặc vật trong một nhằm tránh lặp lại thông tin trong một mệnh đề hoặc câu mới.
 
 - I know a guy. He works for NASA.
 <br>&rarr; I know a guy <u>who works for NASA</u>.
@@ -20,35 +30,88 @@ _Mệnh đề quan hệ_ là _mệnh đề_ được sử dụng để cung cấ
 <br>&rarr; Bill Gates, <u>who founded Microsoft</u>, is a billionaire.
 
 - The park is Tropical Land. We first met there.
-<br>&rarr; The park where we first met is Tropical Land.
+<br>&rarr; The park <u>where we first met</u> is Tropical Land.
 <!-- Need checking for the article -->
 
-_Mệnh đề quan hệ_ được kết nối bởi một _đại từ quan hệ (relative pronoun)_ hoặc một _trạng từ quan hệ (relative adverb)_.
+_Mệnh đề quan hệ_ đứng sau và bổ nghĩa cho một _danh từ_ hoặc _cụm danh từ_ chỉ con người, động vật, sự vật, hoặc là cả mệnh đề đứng trước. Các đối tượng này được gọi chung là _tiền ngữ (antecedent)_.
 
-_Đại từ quan hệ_ đứng kế bên một danh từ mà nó đại diện để làm chủ ngữ hoặc tân ngữ trong mệnh đề quan hệ.
+_Tiền ngữ_ này được giới thiệu vào _mệnh đề quan hệ_ thông qua một _đại từ quan hệ (relative pronoun)_ hoặc một _trạng từ quan hệ (relative adverb)_.
 
-- __which__: (làm chủ ngữ) dùng với sự vật hoặc con vật
+<!-- Antecedent -->
 
-- __which__: (làm tân ngữ) dùng với sự vật hoặc con vật
+## 1. Đại từ quan hệ
+
+_Đại từ quan hệ_ có các chức năng làm chủ ngữ, tân ngữ trực tiếp hoặc tân ngữ của giới từ, và định từ trong _mệnh đề quan hệ_.
+
+#### Làm chủ ngữ trong mệnh đề quan hệ
+
+_Đại từ quan hệ_ làm chủ ngữ trong _mệnh đề quan hệ_ đại diện cho _tiền ngữ_ đứng trước (_danh từ_ hoặc _cụm danh từ_) mà _mệnh đề quan hệ_ bổ nghĩa.
+
+- __which__: dùng với sự vật hoặc con vật
+
+    - The old bike <u>which belonged to my grandfather</u> still rides smoothly.
+    - She want a dog <u>that doesn't bark too much.</u>
+
+- __who__: dùng với người
+
+    - My brother, <u>who lives in a different city</u>, visits us every holiday.
+    - The people <u>who arrived first</u> got the best seats
+
+- __that__: dùng với người, sự vật, và con vật
+    - You are the only person <u>that understands me</u>.
+    - The performance <u>that you put up</u> was fascinating.
+
+
+<!-- 
+relative clauses also modify the entire previous clauses
+
+ -->
+
+#### Làm tân ngữ của động từ hoặc của giới từ
+
+_Đại từ quan hệ_ làm tân ngữ đại diện cho _tiền ngữ_ và làm _tân ngữ_ của _động từ_ hoặc _giới từ_ trong _mệnh đề quan hệ_. Mặc dù _đại từ quan hệ_ này đứng ở đầu _mệnh đề quan hệ_, nó vẫn là _tân ngữ_ bổ trợ cho _động từ_ hoặc _giới từ_ đứng sau.
+
+
+- __which__: dùng với sự vật hoặc con vật
 
     - The game <u>which I love</u> is _Finding Paradise_.
 
-- __who__: (làm chủ ngữ) dùng với người
+    - The flat <u>which we stayed at last week</u> was old.
 
 - __whom__: (làm tân ngữ) dùng với người
 
-    - So you are the person <u>that they always talk about</u>.
+    - So you are the person <u>whom they always talk about</u>.
 
-- __whose__: (làm tân ngữ) chỉ sự sở hữu của đối tượng đứng trước đối với chủ ngữ của mệnh đề quan hệ
+- __that__: (làm tân ngữ) dùng với người, sự vật, và con vật
 
-    - This is the woman <u>whose wallet was stolen</u>.
+    - I have already finished the book <u>that I bought last week</u>.
 
-- __that__: (làm chủ ngữ) dùng với người, sự vật, con vật, và thời gian
+Khi _đại từ quan hệ_ làm tân ngữ cho _giới từ_, _giới từ_ đó có thể được đưa lên trước _đại từ quan hệ_. Cách làm này thường được ưu tiên trong văn phong trang trọng.
 
-- __that__: (làm tân ngữ) dùng với người, sự vật, con vật, và thời gian
+<!-- check if they don't use 'that' -->
+
+- The flat <u>which we stayed __*at*__ last week</u> was old.
+<br>&rarr; The flat <u>___at___ which we stayed  last week</u> was old.
+
+- She is the consultant <u>whom I spoke __*to*__ earlier</u>.
+&rarr; She is the consultant <u>__*to*__ whom I spoke earlier</u>.
 
 
-_Trạng từ quan hệ_ làm cầu nối với một mệnh đề quan hệ.
+
+#### Làm định từ sở hữ trong mệnh đề quan hệ
+
+_Đại từ quan hệ_ làm định từ sở hữu thể hiện sự mối quan hệ sở hữu của _tiền ngữ_ đứng trước đối với chủ ngữ của mệnh đề quan hệ. _Đại từ quan hệ_ này chỉ bao gồm _whose_.
+
+- This is the woman <u>whose wallet was stolen</u>.
+
+- Anyone <u>whose ticket is missing</u> should visit the front desk.
+
+- I spoke to a friend <u>whose uncle is a lawyer</u>.
+
+
+## 2. Trạng từ quan hệ
+
+_Trạng từ quan hệ_ làm cầu nối giữa _tiền ngữ_ và _mệnh đề quan hệ_, thể hiện quan hệ trạng ngữ về thời gian, nơi chốn, hoặc nguyên nhân của _mệnh đề quan hệ_ với _tiền ngữ_. Các _trạng từ quan hệ_ này bao gồm: _when_, _where_, _why_, và _that_.
 
 - __when__: dùng chỉ thời điểm
 
@@ -58,33 +121,133 @@ _Trạng từ quan hệ_ làm cầu nối với một mệnh đề quan hệ.
 
     - This is the park <u>where we first met</u>.
 
+    - This is the hotel <u>where we spent our honeymoon</u>.
+
 - __why__: dùng cho nguyên nhân
 
     - Please tell me the reason <u>why she left</u>.
 
+- __that__: dùng cho cả thời điểm, nơi chốn, và nguyên nhân
+
+    - I will never forget the day <u>that I graduated</u>.
+
+    - There is no reason <u>that you shouldn't apply for the job</u>.
+
+    <!-- Add a different examples -->
+
+
+
+    <!-- - She didn't explain why she was late. -->
+
 
 <!-- 
 Emphasize when to use 'where' and when to use 'which'
+
+where -> in which, at which, on which
+
+when -> in whih at which, on which
+
+why -> for which
+
  -->
 
 # II. PHÂN LOẠI MỆNH ĐỀ QUAN HỆ
 
 ## 1. Mệnh đề quan hệ không xác định (non-defining relative clause)
 
-_Mệnh đề quan hệ không xác định_ cung cấp thông tin thêm cho một đối tượng trong một mệnh đề. Nếu không có nó thì mệnh đề gốc vẫn có thể hiểu được. __Mệnh đề quan hệ không xác định__ luôn được ngăn cách với mệnh đề chính bằng dấu phẩy.
+_Mệnh đề quan hệ không xác định_ cung cấp thông tin thêm cho một đối tượng đã rõ ràng trong câu. Nếu không có nó thì câu vẫn có thể hiểu được. Vì vậy, ta thường sử dụng _mệnh đề quan hệ không xác định_ với các trường hợp:
 
-_Đại từ quan hệ that_ không được sử dụng trong _mệnh đề quan hệ không xác định_.
+- _Tiền ngữ_ là một danh từ riêng đã rõ danh tính
+
+    - Mount Everest, <u>which is the highest mountain above sea level</u>, attracts climbers from around the world.
+    - Shakespeare, <u>who wrote Hamlet</u>, is one of the most influential playwrights in history.
+
+- _Tiền ngữ_ là một đối tượng đã được ngầm hiểu
+
+    - My car, <u>which I bought last year</u>, has broken down twice.
+
+- Khi _tiền ngữ_ là cả một _mệnh đề_
+    - He failed the examination, <u>which disappointed his parents</u>.
+    - The company closed several branches, <u>which resulted in considerable financial losses</u>.
 
 
+__Lưu ý__:
 
+- _Mệnh đề quan hệ không xác định_ luôn được ngăn cách với mệnh đề chính bằng dấu phẩy. 
+
+- _Đại từ quan hệ_ *that* không được sử dụng trong _mệnh đề quan hệ không xác định_.
 
 
 
 ## 2. Mệnh đề quan hệ xác định (defining relative clause)
 
-_Mệnh đề quan hệ xác định_ cung cấp thông tin cần thiết để làm rõ một đối tượng trong một mệnh đề. Nếu không có thông tin này thì mệnh đề gốc không có ý nghĩa.
+_Mệnh đề quan hệ xác định_ cung cấp thông tin cần thiết để làm rõ _tiền ngữ_ trong câu. Nếu không có nó thì câu không rõ nghĩa.
 
-_Mệnh đề quan hệ xác định_ phải được sử dụng thay cho _mệnh đề quan hệ không xác định_ trong các trường hợp sau:
+- The cat <u>which I rescued last week</u>was adopted.
 
-<!-- - Mệnh đề quan hệ đứng sau một _đại từ bất định (indefinite pronoun)_ như _everything, something, anything, nothing, none, little, much,. -->
+- I still recall every word <u>that you said</u>. <!--From "Great wide unknown" by Pealeaf-->
 
+- The student <u>whose bag was lost</u> went to the office to find it.
+
+Trong _mệnh đề quan hệ xác định_, _đại từ quan hệ_ _that_ thường được sử dụng trong các trường hợp sau:
+
+- _Tiền ngữ_ là một _đại từ bất định (indefinite pronoun)_ như _something, someone, nothing, none, etc._ Tuy nhiên, đối với _đại từ bất định_ chỉ con người thì _who_ được ưu tiên sử dụng khi làm chủ ngữ.
+
+    - __*Everything*__ that he said is not true.
+    - __*All*__ <u>that matters</u> is your health.
+    - Is there __*anything*__ <u>that I can do to help</u>?
+
+    - __*No one*__ <u>that I know</u> would behave like that.
+    - __*Anyone*__ <u>*that* wishes to participate</u> may register.
+    - __*Anyone*__ <u>*who* wishes to participate</u> may register.
+
+<!-- check for the name of _dinh tu bat dinh_ -->
+
+- _Tiền ngữ_ được bổ nghĩa bởi _định từ bất định_ như _all, every, each, any, no, some, many, few, most, much, little, both, either, neither, etc_.
+
+    - __*All*__ the money <u>that I had</u> was stolen.
+    - __*Every*__ student <u>that passed the examination</u> received a certificate.
+    - __*Some*__ people <u>that I know</u> prefer working alone.
+    - __*Most* of the products__ <u>that they manufacture</u> are exported.
+    - __*Both*__ of his friends <u>that are mathematicians</u> found this problem difficult.
+
+- _Tiền ngữ_ gồm ít nhất hai trong ba đối tượng con người, động vật, và sự vật.
+
+    - __*The man and the dog*__ <u>that are walking together over there</u> is my neighbor.
+
+
+- _Tiền ngữ_ được bổ nghĩa bởi _tính từ so sánh nhất_.
+
+    - This is the __*best*__ film <u>that I have ever watched</u>.
+    - It was the __*most dangerous*__ experience <u>that we had ever had</u>.
+
+- _Tiền ngữ_ được bổ nghĩa với _only_.
+
+    - This is the __*only*__ solution <u>that works</u>.
+    - She was not the __*only*__ student <u>that had the correct answer</u>.
+
+- _Tiền ngữ_ có số thứ tự.
+
+    - Christopher Columbus was the **_first_** person <u>that made landfall in the Americas on October 12, 1492</u>.
+    - This is the **_second_** book <u>that I have read this month</u>.
+
+- _Tiền ngữ_ có tính từ _same_.
+
+    - This is the __*same*__ problem <u>that we encountered yesterday</u>.
+
+- Cấu trúc cố định _It is ... that ..._.
+
+    - It was my boss who blamed me for the mistake he made.
+
+<!-- - Mệnh đề quan hệ đứng sau một _đại từ bất định (indefinite pronoun)_ như _everything, something, anything, nothing, none, little, much,. 
+
+same
+-->
+
+
+
+
+
+<!-- 
+Paris, which is the capital of France, attracts millions of tourists.
+ -->

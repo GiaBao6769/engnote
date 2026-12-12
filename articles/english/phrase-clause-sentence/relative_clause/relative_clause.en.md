@@ -61,8 +61,7 @@ You must use that in these cases:
 
 - After indefinite pronouns such as all, everything, something, anything, nothing, none, little, much, few, any, only. E.g., Everything that he said is not true.
 
-- After superlative adjectives or words such as the first, the last, the only. E.g., This is the worst thing that has
-ever existed.
+- After superlative adjectives or words such as the first, the last, the only. E.g., This is the worst thing that has ever existed.
 
 - After mixed pronouns both, neither, either.” E.g., Both of my friends that work as engineers don’t bear it out.
 
