@@ -9,6 +9,14 @@ thumbnail: "./images/superlative_thumbnail.png"
 
 ![](./../../../images/superlative_thumbnail.png)
 
+<div class="center-div">
+
+<div id="CUSTOM-CONTENT-SUMMARY" class="hidden content-summary">
+	
+</div>
+
+</div>
+
 
 Bài viết này được viết dựa trên các định nghĩa được viết ở bài [_So sánh hơn_](article.html?ip=comparative).
 

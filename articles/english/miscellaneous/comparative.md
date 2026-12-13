@@ -10,6 +10,14 @@ id: "comparative"
 
 ![](./../../../images/comparative_thumbnail.png)
 
+<div class="center-div">
+
+<div id="CUSTOM-CONTENT-SUMMARY" class="hidden content-summary">
+	
+</div>
+
+</div>
+
 <!-- 
 - Các tính từ không có dạng so sánh hơn / nhất
 

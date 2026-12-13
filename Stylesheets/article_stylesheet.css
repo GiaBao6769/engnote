@@ -2,6 +2,7 @@
     --head1-padding: 0rem;
     --para-padding: 2rem;
     --list-padding: 5rem;
+    --border-radius: 0.25rem
 }
 
 html {
@@ -26,7 +27,11 @@ body.lightmode{
     /* --clr-notchoose: rgb(146, 236, 121); */
     --clr-table-separate: rgb(240, 240, 240);
 
-    --clr-link: blue;
+    --clr-link: rgb(56, 90, 200);
+    --clr-code-bg: rgb(62, 62, 62);
+    --clr-code-text: rgb(157, 203, 255);
+
+    --clr-fill-in: rgb(252, 252, 252);
 }
 
 body.darkmode{
@@ -39,7 +44,13 @@ body.darkmode{
 
     --clr-table-separate: rgb(60, 60, 60);
 
-    --clr-link: rgb(147, 154, 249);
+    --clr-link: rgb(190, 194, 253);
+    --clr-code-bg: rgb(69, 69, 69);
+    --clr-code-text: rgb(170, 197, 250);
+
+
+    --clr-fill-in: rgb(38, 38, 38);
+
 }
 
 a {
@@ -134,35 +145,35 @@ main > * {
 }
 
 
-#CONTENT-SUMMARY {
+.content-summary {
     width: 80%;
     padding: var(--space-small) var(--space-mid) var(--space-small) var(--space-mid);
 
     /* margin-bottom: var(--space-8); */
 
     border: var(--border);
-    border-radius: var(--space-2);
+    border-radius: var(--border-radius);
 
     margin-bottom: var(--space-8);
 }
 
-#CONTENT-SUMMARY a {
+.content-summary a {
     text-decoration: none;
     color: var(--clr-main);
 }
 
-#CONTENT-SUMMARY h1 {
+.content-summary h1 {
     font-size: var(--font-small);
     text-transform: uppercase;
 }
 
-#CONTENT-SUMMARY h2 {
+.content-summary h2 {
     font-size: var(--font-small);
     margin: 0;
     padding-left: var(--space-small);
 }
 
-#CONTENT-SUMMARY h3{
+.content-summary h3{
     font-size: var(--font-small);
     margin: 0;
     padding-left: var(--space-mid);
@@ -245,15 +256,21 @@ main > * {
 }
 
 pre {
-    background-color: rgb(83, 83, 83);
-    max-width: 100%;
+    background-color: var(--clr-code-bg);
+
+    max-width: 90%;
+
+    margin: auto;
+
     overflow-x: auto;
     box-sizing: border-box;
+    border-radius: 0.5rem;
     padding: var(--space-8);
 }
 
 pre code {
     white-space: pre;
+    color: var(--clr-code-text);
 }
 
 table {
@@ -309,11 +326,6 @@ table{
     border-collapse: collapse;
 }
 
-
-/* code {
-    color: rgb(221, 219, 219)
-} */
-
 .text-box {
     display: inline-flex;
     flex-direction: column;
@@ -352,7 +364,7 @@ table{
         margin-right: var(--space-small);
     }
 
-    #CONTENT-SUMMARY {
+    .content-summary {
         width: 80%;
         padding: var(--space-4) var(--space-8) var(--space-4) var(--space-8);
 
@@ -523,13 +535,15 @@ quiz ol{
     field-sizing: content;
     min-width: 100px;
     max-width: 100%;
-    font-size: var(--font-mid);
-
-    color: var(--font-clr);
-
     padding: 4px;
+    
+    font-size: var(--font-mid);
+    color: var(--font-clr);
+    background-color: var(--clr-fill-in);
+
 
     border: 1px solid var(--clr-font);
+    border-radius: var(--space-2);
 }
 
 .fill-in-box:focus {
@@ -542,6 +556,9 @@ quiz ol{
 
     /* width: auto; */
     /* color: var(--clr-font); */
+    min-width: 0;
+    padding-left: var(--space-2);
+    padding-right: var(--space-3);
 
     border: none;
 }

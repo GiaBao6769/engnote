@@ -1,3 +1,7 @@
+
+https://www.ego4u.com/en/cram-up/grammar/passive
+
+
 List of Interjections.
 1. Ofsorrow, grief, or pity : Oh! alas! ah! alack! hoo! welladay ! 2. Of earnestneis or joy : O! eigb ! hey! eh! ha!
 3. Of surmise, wonder, or horror : Ilah! ha! what! h'ra ! height 8t range ! in deed! hey-dey! la! wliow ! zounds! eh! ah! oh! hoity-toity!

@@ -3,7 +3,7 @@ title: "Mệnh đề quan hệ\n(Relative clause)"
 description: ""
 authors: "Gia Bao"
 upload-date: "11/12/2026"
-update-date: "11/12/2026"
+update-date: "12/12/2026"
 type: ""
 id: "relative_clause.vn"
 thumbnail: ""
@@ -109,6 +109,15 @@ _Đại từ quan hệ_ làm định từ sở hữu thể hiện sự mối qua
 - I spoke to a friend <u>whose uncle is a lawyer</u>.
 
 
+| Đại từ quan hệ    | Tiền ngữ                      | Chức năng trong mệnh đề quan hệ   | 
+| ---               | ---                           | ---                               |
+| which             | con vật, sự vật               | chủ ngữ, tân ngữ                  |
+| who               | con người                     | chủ ngữ                           | 
+| whom              | con người                     | tân ngữ                           |
+| that              | con người, con vật, sự vật    | chủ ngữ, tân ngữ                  |
+| whose             | con người, con vật, sự vật    | định từ thể hiện quan hệ sở hữu   |
+
+
 ## 2. Trạng từ quan hệ
 
 _Trạng từ quan hệ_ làm cầu nối giữa _tiền ngữ_ và _mệnh đề quan hệ_, thể hiện quan hệ trạng ngữ về thời gian, nơi chốn, hoặc nguyên nhân của _mệnh đề quan hệ_ với _tiền ngữ_. Các _trạng từ quan hệ_ này bao gồm: _when_, _where_, _why_, và _that_.
@@ -150,6 +159,70 @@ when -> in whih at which, on which
 why -> for which
 
  -->
+
+
+ <div class="quiz-zone">
+
+ 
+
+ <fill-quiz>
+
+ #### Điền đại từ quan hệ hoặc trạng từ quan hệ thích hợp để hoàn thành các câu sau.
+
+
+<div class="question-box">
+
+1. The woman <span>_______</span> lives next door is a famous author.
+
+2. The book <span>_______</span> I borrowed from the library was fascinating.
+
+3. The student <span>_______</span> father is a doctor won the scholarship.
+
+4. The restaurant <span>_______</span> we often have dinner has closed down.
+
+5. The man <span>_______</span> you spoke to yesterday is my uncle.
+
+6. The car <span>_______</span> was parked outside the house belongs to my neighbour.
+
+7. My brother, <span>_______</span> works in London, is visiting us next week.
+
+8. The Eiffel Tower, <span>_______</span> is located in Paris, attracts millions of tourists every year.
+
+9. The reason <span>_______</span> she left the company remains unclear.
+
+10. I will never forget the day <span>_______</span> we first met.
+
+</div>
+
+<details>
+
+<summary><b>Đáp án</b></summary>
+
+1. who | that
+
+2. which | that
+
+3. whose
+
+4. where | that
+
+5. whom | that
+
+6. which |  that
+
+7. who
+
+8. which
+
+9. why | that
+
+10. when | that
+
+</details>
+
+</fill-quiz>
+
+ </div>
 
 # II. PHÂN LOẠI MỆNH ĐỀ QUAN HỆ
 

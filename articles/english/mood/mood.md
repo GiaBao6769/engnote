@@ -48,7 +48,7 @@ _Mệnh để mệnh lệnh_ chỉ bao gồm một cụm động từ được c
 
 - Let him handle that.  <silent>_(yêu cầu)_</silent>
 
-- Please follow me. <silent>_(yêu cầu)_</silent>
+- I will guide you to your room. Please follow me. <silent>_(yêu cầu)_</silent>
 
 - Calm down, Josh. <silent>_(yêu cầu)_</silent>
 
@@ -64,6 +64,8 @@ Phủ định của _mệnh đề mệnh lệnh_ được thêm trợ động t�
 - Don't forget your keys. <silent>_(Lời khuyên, nhắc nhở)_</silent>
 
 - Don't come any closer. <silent>_(mệnh lệnh)_</silent>
+
+- Don't touch the wall; the paint isn't dry yet.
 
 <!-- - Let's not forget about what they did to us. -->
 

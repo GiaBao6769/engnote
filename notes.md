@@ -34,6 +34,8 @@ Capitalize the first letter in the paranthesis if the word/phrase it indicate is
 
 ## Articles
 
+- extraposition construction
+
 - requirements for examples in articles: including different tenses; indicative, negative and arrogative; different subjects and pronouns; modal verbs and auxiliary verbs
 
 - other - another - others - the other(s)
@@ -47,6 +49,8 @@ Capitalize the first letter in the paranthesis if the word/phrase it indicate is
 - thì hiện tại đơn và quá khứ đơn có động từ chính là _be_ không cần trợ động từ
 
 - morphology
+
+- bare predicate nominal
 
 - past participle and present particle can both be used as complements after 'be' and before nouns to modify it.
 
@@ -133,6 +137,8 @@ maybe put the preposition signals to a separated article and only refer to it as
 - create a custom handbook with the same frame. For example, with the frame with 3 sections A, B, C, every page created with that frame wil have that 3 sections.
 
 - create saved records for exercises
+
+- per = dev
 
 
 

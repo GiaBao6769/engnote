@@ -2,7 +2,6 @@
 title: "Tổng hợp và hệ thống hóa kiến thức SQL"
 ---
 
-# ****
 
 # **1. SQL là gì?**
 

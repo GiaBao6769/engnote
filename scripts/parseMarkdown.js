@@ -11,8 +11,6 @@ const authors = document.getElementById("AUTHORS");
 const desc = document.getElementById("DESC");
 const loadingSection = document.getElementById("LOADING-SECTION");
 
-const contentSummary = document.getElementById("CONTENT-SUMMARY");
-
 // JSON
 const indirectPathJson = await getJson("./indirect_path.json");
 //
@@ -153,6 +151,8 @@ async function renderArticle(metadata, content){
 }
 
 function renderArticleSummary(){
+    const contentSummary = document.getElementById("CUSTOM-CONTENT-SUMMARY") || document.getElementById("CONTENT-SUMMARY");
+
     const headings = contentSection.querySelectorAll(":scope > h1, h2, h3");
 
     if (!headings || headings.length === 0) return;
@@ -193,7 +193,7 @@ function renderArticleSummary(){
 ////////// MULTIPLE CHOICE QUIZZES //////////
 
 function getMCDBQuizId(quizId){
-    const articleId = params.get("ip") || metadata["id"];
+    const articleId = params.get("ip") || metadata["id"]; //switch place
     return `${articleId}_${quizId}`;
 }
 
@@ -292,7 +292,7 @@ function resetMultipleChoices(quiz){
         });
 
 
-    quiz.querySelectorAll(".correctOption, .incorrectOption")
+    quiz.querySelectorAll(".quiz-option")
         .forEach(label => {
             label.classList.remove("correctOption", "incorrectOption");
             const input = label.querySelector("input");
