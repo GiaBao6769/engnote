@@ -3,7 +3,7 @@ title: "Mệnh đề quan hệ\n(Relative clause)"
 description: ""
 authors: "Gia Bao"
 upload-date: "11/12/2026"
-update-date: "12/12/2026"
+update-date: "17/12/2026"
 type: ""
 id: "relative_clause.vn"
 thumbnail: ""
@@ -21,17 +21,19 @@ check if relative clause can just modify a noun
 
 # I. GIỚI THIỆU VỀ MỆNH ĐỀ QUAN HỆ
 
-_Mệnh đề quan hệ_ được sử dụng để cung cấp thông tin cho một người hoặc vật trong một nhằm tránh lặp lại thông tin trong một mệnh đề hoặc câu mới.
+_Mệnh đề quan hệ_ được sử dụng để cung cấp thông tin cho một người hoặc vật nhằm tránh lặp lại thông tin trong một mệnh đề hoặc câu mới.
 
 - I know a guy. He works for NASA.
-<br>&rarr; I know a guy <u>who works for NASA</u>.
+<br> I know a guy <u>who works for NASA</u>.
 
 - Bill Gates is a billionaire. He founded Microsoft.
 <br>&rarr; Bill Gates, <u>who founded Microsoft</u>, is a billionaire.
 
 - The park is Tropical Land. We first met there.
 <br>&rarr; The park <u>where we first met</u> is Tropical Land.
-<!-- Need checking for the article -->
+<!-- Need checking for the article 
+Need reformatting to make it not seem that relative clause is a transformation
+-->
 
 _Mệnh đề quan hệ_ đứng sau và bổ nghĩa cho một _danh từ_ hoặc _cụm danh từ_ chỉ con người, động vật, sự vật, hoặc là cả mệnh đề đứng trước. Các đối tượng này được gọi chung là _tiền ngữ (antecedent)_.
 
@@ -74,7 +76,7 @@ _Đại từ quan hệ_ làm tân ngữ đại diện cho _tiền ngữ_ và là
 
 - __which__: dùng với sự vật hoặc con vật
 
-    - The game <u>which I love</u> is _Finding Paradise_.
+    - The game <u>which I love</u> is _Minecraft_.
 
     - The flat <u>which we stayed at last week</u> was old.
 
@@ -124,7 +126,9 @@ _Trạng từ quan hệ_ làm cầu nối giữa _tiền ngữ_ và _mệnh đ�
 
 - __when__: dùng chỉ thời điểm
 
-    - It was such a bittersweet time <u>when I was young</u>.
+    - September is the month <u>when we go back to school</u>.
+    
+    - It was such a bittersweet time <u>when we was young</u>.
 
 - __where__: dùng cho nơi chốn
 
@@ -262,7 +266,9 @@ _Mệnh đề quan hệ xác định_ cung cấp thông tin cần thiết để 
 
 - The student <u>whose bag was lost</u> went to the office to find it.
 
-Trong _mệnh đề quan hệ xác định_, _đại từ quan hệ_ _that_ thường được sử dụng trong các trường hợp sau:
+_That_ và các _đại từ quan hệ_ lẫn _trạng từ quan hệ_ khác có thể được sự dụng bình thường trong _mệnh đề quan hệ xác định_. Nhưng _that_ được đặc biệt được sử dụng thay vì các _đại từ quan hệ_ khác trong các trường hợp sau:
+
+<!-- Not comfortable with the phrase "đặc biệt sử dụng" -->
 
 - _Tiền ngữ_ là một _đại từ bất định (indefinite pronoun)_ như _something, someone, nothing, none, etc._ Tuy nhiên, đối với _đại từ bất định_ chỉ con người thì _who_ được ưu tiên sử dụng khi làm chủ ngữ.
 
@@ -310,12 +316,208 @@ Trong _mệnh đề quan hệ xác định_, _đại từ quan hệ_ _that_ thư
 
 - Cấu trúc cố định _It is ... that ..._.
 
-    - It was my boss who blamed me for the mistake he made.
+    - It was my boss <u>who blamed me for his mistake</u>.
 
 <!-- - Mệnh đề quan hệ đứng sau một _đại từ bất định (indefinite pronoun)_ như _everything, something, anything, nothing, none, little, much,. 
 
-same
 -->
+
+
+# III. MỞ RỘNG
+
+## 1. Rút gọn mệnh đề quan hệ
+
+### 1.1. Rút gọn đại từ quan hệ làm tân ngữ
+
+Trong _mệnh đề quan hệ xác định_, ta có thể lược bỏ  _đại từ quan hệ_ đóng vai trò làm tân ngữ.
+
+- The guy <u>that I've just met earlier</u> was nice. <!-- check out -->
+<br>&rarr; The guy <u>I've just met earlier</u> was nice.
+
+
+
+Lưu ý rằng ta không thể làm tương tự đối với _đại từ quan hệ_ làm chủ ngữ.
+
+- The guy that helped me was nice.
+<br>&rarr; ~~The guy helped me was nice.~~ <silent>_(sai)_<silent>
+
+
+### 1.2. Rút gọn đại từ quan hệ làm chủ ngữ
+
+<!-- 
+Không thể rút gọn khi mệnh đề quan hệ có modal verb
+ -->
+
+#### Rút gọn thành cụm phân từ hiện tại
+
+Khi _mệnh đề quan hệ_ có _đại từ quan hệ_ đóng vai trò làm chủ ngữ, ta có thể biến đổi _mệnh đề quan hệ_ đó thành một _cụm phân từ hiện tại_ theo các bước sau:
+
+- Lược bỏ đại từ quan hệ.
+
+- Lược bỏ trợ động từ.
+
+- Biến đổi động từ của _đại từ quan hệ_ thành dạng _phân từ hiện tại_.
+
+Ví dụ:
+
+- The man <u>who is walking over there</u> is my friend.
+<br>&rarr; The man <u>walking over there</u> is my friend.
+
+<!-- Examples of a pronoun with 2 verbs and
+with negative
+
+non-defining relative clause
+-->
+
+
+Lưu ý rằng ta chỉ có thể biến đổi thành cụm phân từ hiện tại nếu động từ chính ở dạng chủ động và trợ động từ không phải _modal verb_ hoặc _thì hoàn thành_.
+
+<!-- Add link to the present participle clause -->
+
+
+#### Rút gọn thành cụm phân từ hoàn thành
+
+<!-- Biến đổi trợ động từ của thì hoàn thành -->
+
+Nếu _thì_ của _mệnh đề quan hệ_ là _hiện tại hoàn thành_, _hiện tại hoàn thành tiếp diễn_, _quá khứ hoàn thành_, _quá khứ hoàn thành tiếp diễn_ thì ta có thể rút gọn thành _cụm phân từ hoàn thành_ bằng cách:
+<!-- Need checking the term for "cụm phân từ hoàn thành" -->
+
+- Lược bỏ đại từ quan hệ.
+
+- Biến đổi _trợ động từ_ _have (have, has, had)_ nó thành dạng _phân từ hiện tại_ là _having_.
+
+Ví dụ:
+
+- People <u>who had been asked many questions</u> were annoyed.
+<br>&rarr; People <u>having been asked many questions</u> were annoyed.
+
+
+#### Rút gọn thành cụm phân từ quá khứ
+
+_Mệnh đề quan hệ_ ở thể bị động có thể được rút gọn thành một _cụm phân từ quá khứ_ bằng cách:
+
+- Lược bỏ đại từ quan hệ.
+
+- Lược bỏ động từ _be_ kèm _trợ động từ_ nếu có.
+
+Ví dụ:
+
+- The car <u>that were sold yesterday</u> was a lemon.
+<br>&rarr; The car <u>sold yesterday</u> was a lemon.
+<br><silent>_(Chiếc xe bán ra hôm qua là một chiếc xe lỗi)_</silent>
+
+
+#### Rút gọn thành cụm đồng vị
+
+Khi _mệnh đề quan hệ_ có một _cụm danh từ_ làm _bổ ngữ_ cho _đại từ quan hệ_, ta có thể rút gọn thành _cụm đồng vị_ bằng cách:
+
+- Lượt bỏ đại từ quan hệ.
+
+- Lượt bỏ động từ _be_.
+
+<!-- Check if it can be used for perfect tense 
+check if it only apply for non-defing relative clause
+-->
+
+Ví dụ:
+
+- My brother's car, <u>which is a sporty red convertible</u>, is parked outside.
+<br>&rarr; My brother's car, <u>a sporty red convertible</u>, is parked outside.
+
+- Michael, who is my best friend, is coming over for dinner.
+<br>&rarr; Michael, my best friend, is coming over for dinner.
+
+
+
+#### Rút gọn thành cụm giới từ
+
+Khi _mệnh đề quan hệ_ có một _cụm giới từ_ làm _bổ ngữ_ cho _đại từ quan hệ_, ta có thể rút gọn lại thành _cụm giới từ_ như sau:
+
+- Lượt bỏ đại từ quan hệ.
+
+- Lượt bỏ động từ _be_.
+
+Ví dụ:
+
+- The phone <u>that is on the couch</u> is mine.
+<br>&rarr; The phone <u>on the couch</u> is mine.
+
+
+<!-- ### Rút gọn thành cụm tính từ -->
+
+
+
+#### Rút gọn thành cụm to-infinitive
+
+Ta thường rút gọn _mệnh đề quan hệ_ thành cụm to-infinitive khi _tiền ngữ_ được bổ nghĩa bởi số thứ tự, tính từ so sánh nhất, từ _only". Ta rút gọn thông qua các bước sau:
+
+<!-- ; hoặc khi muốn nhấn mạnh sự bắt buộc và lịch trình. -->
+
+- Lượt bỏ đại từ quan hệ.
+
+- Lượt bỏ trợ động từ.
+
+- Biến đổi động từ chính thành dạng _to-infinitive_.
+
+
+Ví dụ:
+
+- Edmund Hillary and Tenzing Norgay were the first climbers <u>who reached the summit of Mount Everest</u>.
+<br>&rarr; Edmund Hillary and Tenzing Norgay were the first climbers <u>to reach the summit of Mount Everest</u>.
+
+- Ms. Thong is one of the last artisans <u>who maintain the traditional craft of making sedge mats in Cam Ne village</u>.
+<br>&rarr; Ms. Thong is one of the last artisans <u>to maintain the traditional craft of making sedge mats in Cam Ne village</u>.
+
+<!-- suggestion: to maintain traditional hand-made rush mats -->
+
+- He was the youngest athlete <u>that attended in the tournament</u>.
+<br>&rarr; He was the youngest <u>athlete to attend in the tournament</u>.
+
+
+
+
+
+<!-- - We still have a big decision that must be made.
+<br>&rarr; We still have a big decision to be made. -->
+
+
+
+
+
+
+<!-- Note about reduced clauses with modal verbs -->
+
+
+## 2. Vị trí của giới từ trong mệnh đề quan hệ
+
+Trong tiếng Anh sử dụng hằng ngày, _giới từ_ trong _mệnh đề quan hệ_ có _đại từ quan hệ_ làm tân ngữ thường được đặt ở cuối câu. _Đại từ quan hệ_ trong trường này cũng có thể được lược bỏ theo quy tắc rút gọn mệnh đề quan hệ.
+
+Ngoài ra, _giới từ_ còn có thể được đưa lên đặt trước _đại từ quan hệ_, và trong trường hợp này _đại từ quan hệ_ không thể bị lược bỏ. Các sắp xếp này thường được dùng trong văn chương hoặc các ngữ cảnh trang trọng.
+
+| Tiếng Anh sử dụng hằng ngày                           | Tiếng Anh trạng trọng                         |
+|:--                                                    |:--                                            |
+| Is that the person (that/whom) you were talking to?   | Is that the person to whom you were talking?  |
+| This is the house (that/which) he lives in.           | This is the town in which he lives.           |
+| She is the first person (that/whom) he lives with.    | She is the first person with whom he lives.   |
+
+<!-- case for reduced -->
+
+
+<!-- ## 3. Thay thế trạng từ quan hệ thành đại từ quan hệ kèm giới từ -->
+
+
+<!-- ## 4. Mệnh đề quan hệ bên trong mệnh đề quan hệ -->
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -323,4 +525,6 @@ same
 
 <!-- 
 Paris, which is the capital of France, attracts millions of tourists.
+
+Compound relative clause
  -->

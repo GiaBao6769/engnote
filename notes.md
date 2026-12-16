@@ -34,6 +34,8 @@ Capitalize the first letter in the paranthesis if the word/phrase it indicate is
 
 ## Articles
 
+- formal and informal English
+
 - extraposition construction
 
 - requirements for examples in articles: including different tenses; indicative, negative and arrogative; different subjects and pronouns; modal verbs and auxiliary verbs
@@ -111,6 +113,8 @@ maybe put the preposition signals to a separated article and only refer to it as
 
 
 ## Coding
+
+- explanation for quizzes
 
 - unify the name for fill-in quiz
 

@@ -188,10 +188,13 @@ main > * {
 }
 
 #CONTENT > h1, h2, h3 {
+    color: var(--clr-main);
+}
+
+#CONTENT > h1, h2, h3, h4 {
     display: block;
     font-weight: bold;
     margin-bottom: var(--space-small); 
-    color: var(--clr-main);
 
     padding-top: var(--space-1);
 }
