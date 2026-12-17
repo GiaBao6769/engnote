@@ -165,6 +165,7 @@ main > * {
 .content-summary h1 {
     font-size: var(--font-small);
     text-transform: uppercase;
+    padding-top: var(--space-4);
 }
 
 .content-summary h2 {
@@ -345,6 +346,11 @@ table{
     margin: var(--space-1) !important;
     font-family: "Times", serif;
 }
+
+u {
+    text-decoration-thickness: 1px;
+}
+
 
 /*########## MEDIA ##########*/
 

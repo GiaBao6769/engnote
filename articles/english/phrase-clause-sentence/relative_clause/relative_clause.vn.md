@@ -41,7 +41,7 @@ _Tiền ngữ_ này được giới thiệu vào _mệnh đề quan hệ_ thông
 
 <!-- Antecedent -->
 
-## 1. Đại từ quan hệ
+## 1. Đại từ quan hệ (relative pronoun)
 
 _Đại từ quan hệ_ có các chức năng làm chủ ngữ, tân ngữ trực tiếp hoặc tân ngữ của giới từ, và định từ trong _mệnh đề quan hệ_.
 
@@ -120,9 +120,11 @@ _Đại từ quan hệ_ làm định từ sở hữu thể hiện sự mối qua
 | whose             | con người, con vật, sự vật    | định từ thể hiện quan hệ sở hữu   |
 
 
-## 2. Trạng từ quan hệ
+## 2. Trạng từ quan hệ (relative adverb)
 
-_Trạng từ quan hệ_ làm cầu nối giữa _tiền ngữ_ và _mệnh đề quan hệ_, thể hiện quan hệ trạng ngữ về thời gian, nơi chốn, hoặc nguyên nhân của _mệnh đề quan hệ_ với _tiền ngữ_. Các _trạng từ quan hệ_ này bao gồm: _when_, _where_, _why_, và _that_.
+_Trạng từ quan hệ_ giới thiệu _mệnh đề quan hệ_ bổ sung thông tin cho _tiền ngữ_ chỉ địa điểm, thời điểm, hoặc nguyên nhân. Các _trạng từ quan hệ_ này bao gồm: _when_, _where_, _why_, và _that_.
+
+Khác với _đại từ quan hệ_, _trạng từ quan hệ_ có chức năng là một trạng ngữ trong _mệnh đề quan hệ_. Do đó, _tiền ngữ_ là không gian, thời gian, hay nguyên nhân của _mệnh đề quan hệ_.
 
 - __when__: dùng chỉ thời điểm
 
@@ -146,28 +148,18 @@ _Trạng từ quan hệ_ làm cầu nối giữa _tiền ngữ_ và _mệnh đ�
 
     - There is no reason <u>that you shouldn't apply for the job</u>.
 
-    <!-- Add a different examples -->
+Lưu ý rằng _trạng từ quan hệ_ không có chức năng làm _chủ ngữ_ hoặc _tân ngữ_ của _mệnh đề quan hệ_. Các trường hợp trên _đại từ quan hệ_ mới là lựa chọn đúng.
 
+Ví dụ trong câu:
 
+- The museum <u>where we visited</u> was busy.
 
-    <!-- - She didn't explain why she was late. -->
+Câu trên sai vì _museum_ ở đây là địa điểm được tham quan (_visited_), vì vậy ta cần một _đại từ quan hệ_ đóng vai trò làm tân ngữ cho động từ _visit_ thay vì sử dụng _trạng từ quan hệ where_.
 
-
-<!-- 
-Emphasize when to use 'where' and when to use 'which'
-
-where -> in which, at which, on which
-
-when -> in whih at which, on which
-
-why -> for which
-
- -->
+- The museum <u>which we visited</u> was busy.
 
 
  <div class="quiz-zone">
-
- 
 
  <fill-quiz>
 
@@ -468,21 +460,12 @@ Ví dụ:
 - Ms. Thong is one of the last artisans <u>who maintain the traditional craft of making sedge mats in Cam Ne village</u>.
 <br>&rarr; Ms. Thong is one of the last artisans <u>to maintain the traditional craft of making sedge mats in Cam Ne village</u>.
 
-<!-- suggestion: to maintain traditional hand-made rush mats -->
-
 - He was the youngest athlete <u>that attended in the tournament</u>.
 <br>&rarr; He was the youngest <u>athlete to attend in the tournament</u>.
 
 
-
-
-
 <!-- - We still have a big decision that must be made.
 <br>&rarr; We still have a big decision to be made. -->
-
-
-
-
 
 
 <!-- Note about reduced clauses with modal verbs -->
@@ -492,18 +475,86 @@ Ví dụ:
 
 Trong tiếng Anh sử dụng hằng ngày, _giới từ_ trong _mệnh đề quan hệ_ có _đại từ quan hệ_ làm tân ngữ thường được đặt ở cuối câu. _Đại từ quan hệ_ trong trường này cũng có thể được lược bỏ theo quy tắc rút gọn mệnh đề quan hệ.
 
-Ngoài ra, _giới từ_ còn có thể được đưa lên đặt trước _đại từ quan hệ_, và trong trường hợp này _đại từ quan hệ_ không thể bị lược bỏ. Các sắp xếp này thường được dùng trong văn chương hoặc các ngữ cảnh trang trọng.
+Ngoài ra, _giới từ_ còn có thể được đưa lên đặt trước _đại từ quan hệ_. Trong trường hợp này _đại từ quan hệ_ không thể bị lược bỏ và _that_ cũng không được sử dụng. Các sắp xếp này thường được dùng trong văn chương hoặc các ngữ cảnh trang trọng.
 
-| Tiếng Anh sử dụng hằng ngày                           | Tiếng Anh trạng trọng                         |
+<!-- 
+| Tiếng Anh sử dụng hằng ngày                           | Tiếng Anh trang trọng                         |
 |:--                                                    |:--                                            |
 | Is that the person (that/whom) you were talking to?   | Is that the person to whom you were talking?  |
 | This is the house (that/which) he lives in.           | This is the town in which he lives.           |
-| She is the first person (that/whom) he lives with.    | She is the first person with whom he lives.   |
+| She is the first person (that/whom) he lives with.    | She is the first person with whom he lives.   | 
+-->
 
-<!-- case for reduced -->
+- Is that the person __(that/whom)__ you were talking __to__?
+<br>Is that the person __to whom__ you were talking?
+
+- This is the house __(that/which)__ he lives in.
+<br>This is the town __in which__ he lives.
+
+- She is the first person __(that/whom)__ he lives with.
+<br> She is the first person __with whom__ he lives.
+
+- The position <u>__(which/that)__ he applied __for__</u> has already been filled.
+<br>The position <u>__for which__ he applied</u> has already been filled.
+
+- The opportunity <u>__which__ they had waited for</u> finally arrived.
+<br>The opportunity <u>__for which__ they had waited</u> finally arrived.
 
 
-<!-- ## 3. Thay thế trạng từ quan hệ thành đại từ quan hệ kèm giới từ -->
+## 3. Thay thế trạng từ quan hệ thành đại từ quan hệ kèm giới từ
+
+Trong tiếng Anh, _giới từ_ có thể được sử dụng để nối với một _danh từ_ hoặc _cụm danh từ_ để làm trạng ngữ chỉ địa điểm, không gian, hoặc nguyên nhân. _Trạng từ quan hệ_ trong _mệnh đề quan hệ_ thì đảm nhận chức năng kết nối với _tiền ngữ_ để chỉ các đối tượng trên. Vì vậy nên trong một _mệnh đề quan hệ_, ta có thể chọn sử dụng _trạng từ quan hệ_ hoặc _đại từ quan hệ_ kèm _giới từ_.
+
+- This is the city <u>__where__ we used to live</u>.
+
+- This is the city <u>__which__ we used to live __in__</u>.
+
+Vị trí của _giới từ_ cũng có thể được đảo lên trước _đại từ quan hệ_.
+
+### 3.1. where &lrarr; in which, on which, at which
+
+Giới từ _in_, _on_, _at_ cần được lựa chọn phù hợp dựa trên vị trí của _tiền ngữ_ trong ngữ cảnh của _mệnh đề quan hệ_.
+
+
+- This is the city __where__ which she lives.
+<br>This is the city __in which__ she lives.
+
+- This is the table __where__ I put my books.
+<br>This is the table __on which__ I put my books.
+
+- Ocean Pearl is the hotel __where__ we stayed last vacation.
+<br>Ocean Pearl is the hotel __at which__ we stayed last vacation.
+
+### 3.2. when &lrarr; in which, at which
+
+Giới từ _in_ và _at_ được sử dụng dựa trên thời gian được thể hiện. Trong đó, _in_ chỉ một quãng thời gian, còn _at_ chỉ một thời điểm cụ thể.
+
+- Mid-Autumn Festival is the occasion __when__ they sell mooncakes!
+<br>Mid-Autumn Festival is the occasion __in which__ they sell mooncakes!
+
+- I don't remember the moment __when__ he arrived.
+<br>I don't remember the moment __at which__ he arrived.
+
+
+### 3.3. why &lrarr; for which
+
+Giới từ _for_ trong trường được đặt lên trước _which_ thay vì ở cuối _mệnh đề quan hệ_.
+
+- They don't know the reason __why__ he refused.
+<br>They don't know the reason __for which__ he refused.
+
+- Freedom was cause __why__ they fought.
+<br>Freedom was cause __for which__ they fought.
+
+
+<!-- 
+where -> in which, at which, on which
+
+when -> in whih at which, on which
+
+why -> for which
+
+ -->
 
 
 <!-- ## 4. Mệnh đề quan hệ bên trong mệnh đề quan hệ -->

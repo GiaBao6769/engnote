@@ -3,7 +3,7 @@ title: "Danh sách các cập nhật"
 thumbnail: "images/update_thumbnail.png"
 
 upload-date: "15/11/2026"
-update-date: "12/12/2026"
+update-date: "17/12/2026"
 ---
 
 
