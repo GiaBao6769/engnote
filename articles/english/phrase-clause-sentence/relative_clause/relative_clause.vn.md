@@ -416,8 +416,8 @@ Ví dụ:
 - My brother's car, <u>which is a sporty red convertible</u>, is parked outside.
 <br>&rarr; My brother's car, <u>a sporty red convertible</u>, is parked outside.
 
-- Michael, who is my best friend, is coming over for dinner.
-<br>&rarr; Michael, my best friend, is coming over for dinner.
+- Michael, <u>who is my best friend</u>, is coming over for dinner.
+<br>&rarr; Michael, <u>my best friend</u>, is coming over for dinner.
 
 
 
@@ -441,7 +441,7 @@ Ví dụ:
 
 #### Rút gọn thành cụm to-infinitive
 
-Ta thường rút gọn _mệnh đề quan hệ_ thành cụm to-infinitive khi _tiền ngữ_ được bổ nghĩa bởi số thứ tự, tính từ so sánh nhất, từ _only". Ta rút gọn thông qua các bước sau:
+Ta thường rút gọn _mệnh đề quan hệ_ thành cụm to-infinitive khi _tiền ngữ_ được bổ nghĩa bởi số thứ tự, tính từ so sánh nhất, từ _only_. Ta rút gọn thông qua các bước sau:
 
 <!-- ; hoặc khi muốn nhấn mạnh sự bắt buộc và lịch trình. -->
 
@@ -506,8 +506,7 @@ Ngoài ra, _giới từ_ còn có thể được đưa lên đặt trước _đ�
 Trong tiếng Anh, _giới từ_ có thể được sử dụng để nối với một _danh từ_ hoặc _cụm danh từ_ để làm trạng ngữ chỉ địa điểm, không gian, hoặc nguyên nhân. _Trạng từ quan hệ_ trong _mệnh đề quan hệ_ thì đảm nhận chức năng kết nối với _tiền ngữ_ để chỉ các đối tượng trên. Vì vậy nên trong một _mệnh đề quan hệ_, ta có thể chọn sử dụng _trạng từ quan hệ_ hoặc _đại từ quan hệ_ kèm _giới từ_.
 
 - This is the city <u>__where__ we used to live</u>.
-
-- This is the city <u>__which__ we used to live __in__</u>.
+<br> This is the city <u>__which__ we used to live __in__</u>.
 
 Vị trí của _giới từ_ cũng có thể được đảo lên trước _đại từ quan hệ_.
 
@@ -516,60 +515,38 @@ Vị trí của _giới từ_ cũng có thể được đảo lên trước _đ�
 Giới từ _in_, _on_, _at_ cần được lựa chọn phù hợp dựa trên vị trí của _tiền ngữ_ trong ngữ cảnh của _mệnh đề quan hệ_.
 
 
-- This is the city __where__ which she lives.
-<br>This is the city __in which__ she lives.
+- This is the city <u>__where__ which she lives</u>.
+<br>This is the city <u>__in which__ she lives</u>.
 
-- This is the table __where__ I put my books.
-<br>This is the table __on which__ I put my books.
+- This is the table <u>__where__ I put my books</u>.
+<br>This is the table <u>__on which__ I put my books</u>.
 
-- Ocean Pearl is the hotel __where__ we stayed last vacation.
-<br>Ocean Pearl is the hotel __at which__ we stayed last vacation.
+- Ocean Pearl is the hotel <u>__where__ we stayed last vacation</u>.
+<br>Ocean Pearl is the hotel <u>__at which__ we stayed last vacation</u>.
 
 ### 3.2. when &lrarr; in which, at which
 
 Giới từ _in_ và _at_ được sử dụng dựa trên thời gian được thể hiện. Trong đó, _in_ chỉ một quãng thời gian, còn _at_ chỉ một thời điểm cụ thể.
 
-- Mid-Autumn Festival is the occasion __when__ they sell mooncakes!
-<br>Mid-Autumn Festival is the occasion __in which__ they sell mooncakes!
+- Mid-Autumn Festival is the occasion <u>__when__ they sell mooncakes</u>!
+<br>Mid-Autumn Festival is the occasion <u>__in which__ they sell mooncakes</u>!
 
-- I don't remember the moment __when__ he arrived.
-<br>I don't remember the moment __at which__ he arrived.
+- I don't remember the moment <u>__when__ he arrived</u>.
+<br>I don't remember the moment <u>__at which__ he arrived</u>.
 
 
 ### 3.3. why &lrarr; for which
 
 Giới từ _for_ trong trường được đặt lên trước _which_ thay vì ở cuối _mệnh đề quan hệ_.
 
-- They don't know the reason __why__ he refused.
-<br>They don't know the reason __for which__ he refused.
+- They don't know the reason <u>__why__ he refused</u>.
+<br>They don't know the reason <u>__for which__ he refused</u>.
 
-- Freedom was cause __why__ they fought.
-<br>Freedom was cause __for which__ they fought.
-
-
-<!-- 
-where -> in which, at which, on which
-
-when -> in whih at which, on which
-
-why -> for which
-
- -->
+- Freedom was cause <u>__why__ they fought</u>.
+<br>Freedom was cause <u>__for which__ they fought</u>.
 
 
 <!-- ## 4. Mệnh đề quan hệ bên trong mệnh đề quan hệ -->
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -578,4 +555,38 @@ why -> for which
 Paris, which is the capital of France, attracts millions of tourists.
 
 Compound relative clause
+ -->
+
+# IV. MỆNH ĐỀ QUAN HỆ TOÀN CÂU (SENTENTIAL RELATIVE CLAUSE)
+
+Ngoài việc bổ nghĩa cho _tiền ngữ_ là danh từ, _mệnh đề quan hệ_ còn có thể bổ nghĩa cho toàn bộ một ý tưởng trong một vị ngữ, một mệnh đề, một câu, hoặc một nhóm nhiều câu. Trong trường hợp này, chúng được gọi là _mệnh đề quan hệ toàn câu_.
+
+_Mệnh đề quan hệ toàn câu_ là một _mệnh đề quan hệ không xác định_ được ngăn cách với phần còn lại của câu bằng dấu phẩy và được giới thiệu bởi _đại từ quan hệ which_ đóng vai trò đại diện cho _tiền ngữ_ là ý tưởng của vị ngữ, mệnh đề, câu, hoặc nhóm câu ở trước.
+
+- Scientists has figured out that the disease can be contagious, <u>which made many people worry</u>.
+
+- Manchester United scored in the last minute, which no one expected.
+
+- He came back home all of a sudden on vacation, <u>which surprised his parents very much</u>.
+
+- The football match was cancelled, <u>which disapppointed a lot of fans</u>.
+
+- The government has announced a new policy, <u>which has caused considerable controversy</u>.
+
+- He missed the bus, had to walk to work, and arrived late, <u>which ruined his entire morning</u>.
+
+Trong các ví dụ trên, _which_ không đại diện cho một _cụm danh từ_ nào mà là ý tưởng được thể hiện ở trước nó.
+
+Trong _mệnh đề quan hệ toàn câu_, _which_ không chỉ làm _đại từ quan hệ_ đóng vai trò làm _chủ ngữ_ hoặc _tân ngữ_ mà còn có thể làm _định từ_.
+
+<!-- Need to be more specific about the function of the determiner, whether for subject noun phrases in the relative clauses, etc. -->
+
+- I often have a lot of time during class, <u>__in which__ time I decided to read classical books</u>.
+
+- It might rain tomorrow, <u>__in which case__ you should bring umbrella</u>.
+
+- The negotiations have reached a deadlock. Neither side seems willing to compromise, <u>__at which point__ a third-party mediator may be necessary</u>.
+
+<!-- 
+since, from, by when
  -->

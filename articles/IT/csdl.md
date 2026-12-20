@@ -922,5 +922,3 @@ Chúng sử dụng chung nhiều cú pháp SQL nhưng có những khác biệt v
 **Khuyến nghị:** Hãy chọn một DBMS để học thực hành trước. Nếu chưa có lựa chọn, MySQL hoặc PostgreSQL đều phù hợp để bắt đầu.
 
 **Định hướng học tiếp:** Mình khuyên bạn nên học sâu về `Subqueries`, sau đó là `CTE` và `Window Functions`. Đây là những kiến thức giúp bạn chuyển từ viết các truy vấn SQL cơ bản sang giải quyết các bài toán truy vấn phức tạp.
-
-Mình cũng có thể chuẩn bị một bài luyện SQL mỗi ngày, tăng dần độ khó và có đáp án giải thích để bạn củng cố kiến thức.

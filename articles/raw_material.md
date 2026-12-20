@@ -1,4 +1,4 @@
-
+https://yourenglishpal.com/grammar/reduced-relative-clauses/
 https://www.ego4u.com/en/cram-up/grammar/passive
 
 
