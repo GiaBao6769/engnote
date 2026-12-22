@@ -5,15 +5,10 @@
 
 }
 
-
-body * {
-    font-family: "Tinos", serif;
-}
-
-
-
-
 :root{
+    --serif-font: "Tinos", Cambria, serif;
+    --sans-serif-font: "Google Sans", Arial, Helvetica, sans-serif;
+
     --clr-text: black;
     --clr-background: white;
 
@@ -37,15 +32,22 @@ body * {
     --space-huge: 12rem;
 
     --font-small: 1.2rem;
-    --font-mid: 1.5rem;
+    --font-mid: 1.4rem;
+
     --font-head1: 2.4rem;
     --font-head2: 2rem;
-    --font-head3: 1.6rem;
+    --font-head3: 2rem;
+
     --font-big: 3rem;
     
     --border: 4px solid var(--clr-main);
     --border-radius: var(--space-small);
 }
+
+body * {
+    font-family: var(--serif-font);
+}
+
 
 body.lightmode{
     --clr-font: black;
@@ -95,14 +97,7 @@ body.darkmode{
 body{
     background-color: var(--clr-bg);
     color: var(--clr-font);
-
-    /* background-color: red; */
 }
-
-*{
-    font-family: "Times New Roman", Times, serif;
-}
-
 
 #BANNER{
     height: var(--space-big);

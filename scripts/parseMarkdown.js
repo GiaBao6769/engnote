@@ -306,8 +306,6 @@ function resetMultipleChoices(quiz){
 async function renderMultipleChoice() {
     const quizzes = contentSection.querySelectorAll("quiz");
 
-    if (quizzes === null) return;
-
     // get each quizBlock to convert to radio buttons
     quizzes.forEach(async (quiz, quizId) => {
         // get the answers from details tags in md
@@ -323,17 +321,19 @@ async function renderMultipleChoice() {
 
         questions.forEach((question, questionId) => {
 
-            const questionText = question.querySelector("p").textContent.trim();
+            const questionText = question.querySelector("p").innerHTML.trim();
 
             const options = question.querySelectorAll("ul > li");
             const fieldset = document.createElement("fieldset");
     
             fieldset.dataset.quizId = `${quizParse}-${questionId}`;
 
-            const p = document.createElement("p");
-            p.innerText = `${questionId+1}. ${questionText}`;
+            const quizStatement = document.createElement("div");
+            quizStatement.innerHTML = `${questionText}`;
+            quizStatement.classList.add("quiz-statement");
 
-            fieldset.append(p);
+
+            fieldset.append(quizStatement);
 
             options.forEach((option) => {
                 const text = option.textContent.trim();

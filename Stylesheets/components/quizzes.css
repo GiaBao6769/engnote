@@ -1,0 +1,224 @@
+/*########## QUIZZES ##########*/
+
+quiz{
+    margin-bottom: 0 !important;
+    font-size: var(--font-mid);
+}
+
+quiz > :is(p, table, blockquote) {
+    margin-bottom: var(--margin-bottom);
+}
+
+quiz .quiz-statement {
+    padding-left: var(--space-4);
+}
+
+quiz input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+quiz fieldset {
+    padding-bottom: var(--space-2);
+    margin-bottom: var(--space-6);
+    border: none;
+    border-bottom: 1px solid var(--clr-silent);
+}
+
+.quiz-option {
+    display: flex;
+    align-items: center;
+    padding: var(--space-2);
+    gap: 0.5rem;
+    cursor: pointer;
+
+    padding-left: var(--para-padding);
+}
+
+quiz .correctOption{
+    background-color: var(--clr-bg-correct);
+}
+
+.quiz-option:has(input:checked){
+
+    background-color: var(--clr-main-light);
+    
+    &.correctOption{
+        background-color: var(--clr-bg-correct);
+        font-weight: bold;
+    }
+    &.incorrectOption{
+        background-color: var(--clr-bg-incorrect);
+    }
+}
+
+.optionLetter {
+    font-weight: bold;
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0;
+    margin-bottom: 0 !important;
+}
+
+.formButton{
+    color: var(--clr-font);
+    background-color: var(--clr-bg);
+    border: 1px solid var(--clr-font);
+
+    padding: var(--space-2);
+
+    border-radius: 0.5rem;
+    margin-left: var(--space-4);
+
+    font-size: var(--font-mid);
+}
+
+.formButton:active{
+    background-color: aliceblue;
+    transform: scale(0.98);
+}
+
+.formButton:hover{
+    background-color: var(--clr-main-light)
+}
+
+.quiz-zone {
+    background-color: var(--clr-slight-highlight);
+    padding: var(--space-6);
+
+    border-radius: 1rem;
+    border: 1px dashed var(--clr-font);
+}
+    
+quiz label {
+    display: block;
+    cursor: pointer;
+}
+
+quiz ol{
+    padding-left: 0;
+    margin-bottom: var(--space-4);
+}
+
+/*########## FILL QUIZZES ##########*/
+
+.word-box ul{
+    /* background-color: tomato; */
+    list-style-type: none;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid var(--clr-font);
+    padding: var(--space-1);
+    margin-bottom: var(--space-small);
+}
+
+.word-box ul li{
+    display: block;
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;   
+}
+
+
+.fill-space {
+    background-color: var(--clr-bg);
+}
+
+.quiz-zone .fill-space {
+    background-color: var(--clr-slight-highlight);
+}
+
+.question-box .fill-in-box {
+    field-sizing: content;
+    min-width: 100px;
+    max-width: 100%;
+    padding: 4px;
+    
+    font-size: var(--font-mid);
+    color: var(--font-clr);
+    background-color: var(--clr-fill-in);
+
+
+    border: 1px solid var(--clr-font);
+    border-radius: var(--space-2);
+}
+
+.fill-in-box:focus {
+    outline-color: var(--clr-main);
+}
+
+.question-box li.correctOption .fill-in-box {
+    color: var(--clr-font-correct);
+    font-weight: bold;
+
+    /* width: auto; */
+    /* color: var(--clr-font); */
+    min-width: 0;
+    padding-left: var(--space-2);
+    padding-right: var(--space-3);
+
+    border: none;
+}
+
+.question-box li.incorrectOption .fill-in-box {
+    /* background-color: var(--clr-bg-incorrect); */
+    color: var(--clr-font-incorrect);
+    /* font-style: italic; */
+    text-decoration: line-through;
+    min-width: 0;
+
+    border: none;
+}
+
+.fix-box{
+    color: var(--clr-font-correct);
+    font-style: italic;
+}
+
+
+/* ########## TRUE FALSE QUIZZES */
+
+tf-quiz{
+    /* background-color: red; */
+    /* margin: 3rem; */
+}
+
+.statement{
+    display: flex;
+    border: 1px solid black;
+    /* background-color: red; */
+
+    justify-content: space-between;
+}
+
+.tf-div{
+    /* border: 1px dotted black; */
+}
+
+.tf-div input{
+    width: 3rem;
+}
+
+.tf {
+    list-style-type: none;
+    display: flex;
+    /* background-color: red; */
+}
+
+.tf li{
+    width: 3rem;
+    text-align: center;
+    font-weight: bold;
+    /* background-color: red; */
+    /* margin: 1px; */
+}

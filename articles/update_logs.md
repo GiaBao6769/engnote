@@ -6,7 +6,7 @@ upload-date: "15/11/2026"
 update-date: "21/12/2026"
 ---
 
-- [21/12/2026] Bổ sung _mệnh đề quan hệ toàn câu (sentential relative clause) vào bài viết[Mệnh đề quan hệ (Relative clause)](article.html?ip=relative_clause).
+- [21/12/2026] Bổ sung _mệnh đề quan hệ toàn câu (sentential relative clause)_ vào bài viết [Mệnh đề quan hệ (Relative clause)](article.html?ip=relative_clause).
 
 - [17/12/2026] Bổ sung một nửa phần mở rộng cho [Mệnh đề quan hệ (Relative clause)](article.html?ip=relative_clause).
 

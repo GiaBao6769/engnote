@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article</title>
+
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+
+    <!-- <meta property="og:title" content="Engnote">
+    <meta property="og:image" content="https://raw.githubusercontent.com/GiaBao6769/engnote/refs/heads/main/images/logo.png">
+    <meta name="og:description" content=""> -->
+
+
+    <link rel="stylesheet" href="Stylesheets/template.css">
+    <link rel="stylesheet" href="Stylesheets/stylesheet.css">
+    <link rel="stylesheet" href="Stylesheets/page_style/article.css">
+    <link rel="stylesheet" href="Stylesheets/components/article_card.css">
+    <link rel="stylesheet" href="Stylesheets/components/quizzes.css">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+
+<body class="lightmode">
+
+<nav id="NAVBAR"></nav>
+
+<main>
+    <section id="METADATA" class="center-section article-section">
+        <div class="center-div">
+            <h1 id="TITLE"></h1>
+        </div>
+
+        
+        <div id="ARTICLE-INFO">
+            <div>
+                <p><b>Tác giả:</b></p>
+                <ul id="AUTHORS"></ul>
+            </div>
+            
+            <ul id="DATES" class="hidden">
+                <li>
+                    <p><b>Upload date: </b></p>
+                    <p id="UPLOAD-DATE"></p>
+                </li>
+
+                <li>
+                    <p><b>Last update: </b></p>
+                    <p id="UPDATE-DATE"></p>
+                </li>
+            </ul>
+        </div>
+
+        <div id="DESC" class="hidden"></div>
+
+        <div class="center-div">
+            <div id="CONTENT-SUMMARY" class="hidden content-summary">
+                
+            </div>
+        </div>
+
+
+    </section>
+
+
+    <section id="LOADING-SECTION" class="center-section">
+        <div class="loading">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </section>
+
+    </section>
+
+    <section id="CONTENT" class="center-section article-section">
+
+    </section>
+
+    
+</main>
+
+
+<footer id="FOOTER"></footer>
+
+<script type="module" src="scripts/main.js"></script>
+<script type="module" src="scripts/parseMarkdown.js"></script>
+
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MQ4PG6DH"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+</script>
+
+</body>
+
+</html>
