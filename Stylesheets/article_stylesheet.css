@@ -28,8 +28,8 @@ body.lightmode{
     --clr-table-separate: rgb(240, 240, 240);
 
     --clr-link: rgb(56, 90, 200);
-    --clr-code-bg: rgb(62, 62, 62);
-    --clr-code-text: rgb(157, 203, 255);
+    --clr-code-bg: rgb(221, 221, 221);
+    --clr-code-text: rgb(59, 61, 118);
 
     --clr-fill-in: rgb(252, 252, 252);
 }
@@ -165,6 +165,7 @@ main > * {
 .content-summary h1 {
     font-size: var(--font-small);
     text-transform: uppercase;
+    padding-top: var(--space-4);
 }
 
 .content-summary h2 {
@@ -188,10 +189,13 @@ main > * {
 }
 
 #CONTENT > h1, h2, h3 {
+    color: var(--clr-main);
+}
+
+#CONTENT > h1, h2, h3, h4 {
     display: block;
     font-weight: bold;
     margin-bottom: var(--space-small); 
-    color: var(--clr-main);
 
     padding-top: var(--space-1);
 }
@@ -271,6 +275,7 @@ pre {
 pre code {
     white-space: pre;
     color: var(--clr-code-text);
+    font-family: "courier new";
 }
 
 table {
@@ -332,7 +337,7 @@ table{
     justify-content: center;
 
     align-items: center;
-    border: 2px solid var(--clr-main);
+    border: var(--border);
     border-radius: 4px;
     font-weight: bold;
 
@@ -342,6 +347,11 @@ table{
     margin: var(--space-1) !important;
     font-family: "Times", serif;
 }
+
+u {
+    text-decoration-thickness: 1px;
+}
+
 
 /*########## MEDIA ##########*/
 

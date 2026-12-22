@@ -9,7 +9,7 @@ thumbnail: "./images/structures_thumbnail.png"
 
 # I. GIỚI THIỆU VỀ CẤU TRÚC ĐẢO NGỮ
 
-_Đảo ngữ_ là cấu trúc được sử dụng rộng rãi, đặc biệt trong văn viết và các ngữ cảnh tương đối trang trọng trang trọng. Đây là cấu trúc được dùng để nhấn mạnh khi nói hoặc viết.
+_Đảo ngữ_ là cấu trúc được sử dụng rộng rãi, đặc biệt trong văn viết và các ngữ cảnh tương đối trang trọng. Đây là cấu trúc được dùng để nhấn mạnh khi nói hoặc viết.
 
 Cấu trúc _đảo ngữ_ thường được thể hiện bằng việc đảo trạng từ hoặc cụm trạng từ được nhấn mạnh lên đầu câu và nối tiếp với mệnh đề chính bằng một trợ động từ.
 
@@ -145,6 +145,8 @@ Công thức đảo ngữ với _little_: ___Little + Aux/Modal + S + VP___
 Ví dụ một số trạng ngữ chỉ vị trí bao gồm: 
 
 - Trạng từ chỉ vị trí: _here, there, outside, etc._ 
+
+    - "When we got to Wuthering Heights, there he stood at the front door."
 
 - Cụn giới từ chỉ vị trí: _on an island, over there, in an distance, etc._ 
 

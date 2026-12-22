@@ -13,23 +13,23 @@
 | Statement 5:  ashdahdiusahdauihdiuashdiuashdiuahduiashduiasdhsaihdaiudhiash| | |
 
 
-1. Statement 1
+1. Statement 1: lorem sjbjsad as dhas d ashd asjd  
 	- True.
 	- False
 
-2. Statement 2
+2. Statement 2: shjdhs  ashda sdj  shd ad as dh sai s 
 	- True
 	- False.
 
-3. Statement 3
+3. Statement 3: ashdjasidh sahduisahduiashdiasuhduisa 
 	- True
 	- False.
 
-4. Statement 4
+4. Statement 4: hadhasidhiasuhdiusahdi
 	- True.
 	- False
 
-5. Statement 5
+5. Statement 5: ashdahdiusahdauihdiuashdiuashdiuahduiashduiasdhsaihdaiudhiash
 	- True.
 	- False
 

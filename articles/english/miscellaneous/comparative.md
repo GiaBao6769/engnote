@@ -222,9 +222,9 @@ Nếu từ so sánh là _tính từ dài_ hoặc _trạng từ dài_, ta lặp l
 
 <center><div class="text-box">
 
-_more and more_ + comparative
+_more and more_ + adj
 
-_less and less_ + comparative
+_less and less_ + adj
 
 </div></center>
 
