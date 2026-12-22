@@ -352,7 +352,7 @@ async function renderMultipleChoice() {
                 label.classList.add("quiz-option");
 
                 const optionLetter = document.createElement("p");
-                optionLetter.textContent = letter;
+                optionLetter.textContent = `${letter}.`;
                 optionLetter.classList.add("optionLetter");
 
                 const optionContent = document.createElement("span");
