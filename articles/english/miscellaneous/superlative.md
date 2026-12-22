@@ -155,6 +155,8 @@ Trạng từ so sánh nhất có tác dụng tương tự một trạng từ th�
 
 
 <!-- 
+Thay _the_ bang _dinh tu so huu_
+
 # NOTE (unformatted)
 - Khi muốn nói về thứ tự: ta thêm từ chỉ thứ từ (first, second, third) vào giữa "the" và tính từ hoặc trạng từ.
 

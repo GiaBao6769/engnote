@@ -40,7 +40,7 @@ Vị ngữ là thành phần chứa hành động và thông tin về chủ ng�
 
 ### 2.2. Tân ngữ
 
-Tân ngữ là thành phần nhận hành động hoặc bị ảnh hưởng bởi hành động được gây ra bởi động từ. Tân ngữ có thể là danh từ (cụm danh từ, cụm danh động từ) hoặc đại từ ở dạng tân ngữ (me, you, him, her, it, us, them).
+_Tân ngữ_ là thành phần nhận hành động hoặc bị ảnh hưởng bởi hành động được gây ra bởi động từ. Tân ngữ có thể là danh từ (cụm danh từ, cụm danh động từ) hoặc đại từ ở dạng tân ngữ (me, you, him, her, it, us, them).
 
 Tân ngữ chỉ xuất hiện khi động từ được sử dụng thuộc nhóm các động từ cần có tân ngữ như _ngoại động từ (transitive verbs)_, _động từ phức (complex transitive verbs)_, hoặc _động từ hai tân ngữ (ditransitive verbs)_.
 
@@ -48,14 +48,14 @@ Tân ngữ được chia làm hai loại là _tân ngữ trực tiếp (direct o
 
 __Tân ngữ trực tiếp__
 
-Tân ngữ trực tiếp bị tác động trực tiếp bởi động từ.
+_Tân ngữ trực tiếp_ là đối tượng bị tác động trực tiếp bởi động từ.
 
 - I like *ice cream*.
 - Sofia is playing *the piano*.
 
 __Tân ngữ gián tiếp__
 
-Tân ngữ gián tiếp thường đứng cùng _tân ngữ trực tiếp_ và chỉ đối tượng nhận hoặc hưởng lợi từ hành động.  xuất hiện khi động từ được sử dụng là một động từ hai tân ngữ.
+_Tân ngữ gián tiếp_ là đối tượng nhận hoặc hưởng lợi từ hành động và đứng cùng _tân ngữ trực tiếp_. Nó có thể được sử dụng khi động từ là một _động từ hai tân ngữ_.
 
 - My mom gave *me* a lunchbox.
 - I bought *my kid* a new backpack.
