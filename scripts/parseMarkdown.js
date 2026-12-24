@@ -319,6 +319,8 @@ async function renderMultipleChoice() {
 
         const questions = quiz.querySelectorAll("ol > li");
 
+        const div = document.createElement("div");
+
         questions.forEach((question, questionId) => {
 
             const questionText = question.querySelector("p").innerHTML.trim();
@@ -352,7 +354,7 @@ async function renderMultipleChoice() {
                 label.classList.add("quiz-option");
 
                 const optionLetter = document.createElement("p");
-                optionLetter.textContent = `${letter}.`;
+                optionLetter.textContent = `${letter}`;
                 optionLetter.classList.add("optionLetter");
 
                 const optionContent = document.createElement("span");
@@ -362,9 +364,10 @@ async function renderMultipleChoice() {
                 fieldset.append(label);
             });
 
-            question.replaceWith(fieldset);
-
+            div.appendChild(fieldset);
         });
+
+        quiz.querySelector("ol").replaceWith(div);
 
         const submitButton = document.createElement("button");
         submitButton.type = "button";

@@ -29,7 +29,7 @@ quiz fieldset {
     display: flex;
     align-items: center;
     padding: var(--space-2);
-    gap: 0.5rem;
+    gap: 0.6rem;
     cursor: pointer;
 
     padding-left: var(--para-padding);
@@ -52,6 +52,8 @@ quiz .correctOption{
     }
 }
 
+
+
 .optionLetter {
     font-weight: bold;
 
@@ -61,6 +63,19 @@ quiz .correctOption{
 
     padding: 0;
     margin-bottom: 0 !important;
+
+    width: var(--font-mid);
+    height: var(--font-mid);
+
+    padding: var(--space-4);
+}
+.quiz-option .optionLetter::after {
+    content: "."
+} 
+
+.quiz-option:has(input:checked) .optionLetter {
+    outline: 2px solid var(--clr-font);
+    border-radius: 100%;
 }
 
 .formButton{
@@ -98,10 +113,7 @@ quiz label {
     cursor: pointer;
 }
 
-quiz ol{
-    padding-left: 0;
-    margin-bottom: var(--space-4);
-}
+
 
 /*########## FILL QUIZZES ##########*/
 

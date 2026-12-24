@@ -100,7 +100,7 @@ Khi _đại từ quan hệ_ làm tân ngữ cho _giới từ_, _giới từ_ đ�
 
 
 
-#### Làm định từ sở hữ trong mệnh đề quan hệ
+#### Làm định từ sở hữu trong mệnh đề quan hệ
 
 _Đại từ quan hệ_ làm định từ sở hữu thể hiện sự mối quan hệ sở hữu của _tiền ngữ_ đứng trước đối với chủ ngữ của mệnh đề quan hệ. _Đại từ quan hệ_ này chỉ bao gồm _whose_.
 
@@ -252,7 +252,7 @@ __Lưu ý__:
 
 _Mệnh đề quan hệ xác định_ cung cấp thông tin cần thiết để làm rõ _tiền ngữ_ trong câu. Nếu không có nó thì câu không rõ nghĩa.
 
-- The cat <u>which I rescued last week</u>was adopted.
+- The cat <u>which I rescued last week</u> was adopted.
 
 - I still recall every word <u>that you said</u>. <!--From "Great wide unknown" by Pealeaf-->
 
