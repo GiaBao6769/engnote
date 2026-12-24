@@ -311,18 +311,13 @@ async function renderMultipleChoice() {
         // get the answers from details tags in md
         const details = quiz.querySelector("details");
         const correctAnswers = details.querySelector("p").innerHTML.replace(/[^A-D]/g, "");
-
         details.classList.add("hidden");
 
         quiz.dataset.correctAnswers = correctAnswers;
         quiz.dataset.quizId = `${quizId}`;
 
         const questions = quiz.querySelectorAll("ol > li");
-
-        const div = document.createElement("div");
-
         questions.forEach((question, questionId) => {
-
             const questionText = question.querySelector("p").innerHTML.trim();
 
             const options = question.querySelectorAll("ul > li");
@@ -364,10 +359,17 @@ async function renderMultipleChoice() {
                 fieldset.append(label);
             });
 
-            div.appendChild(fieldset);
+            question.replaceWith(fieldset);
         });
 
-        quiz.querySelector("ol").replaceWith(div);
+        const ols = quiz.querySelectorAll("ol");
+        ols.forEach(ol => {
+            const div = document.createElement("div");
+            div.replaceChildren(...ol.childNodes);
+            ol.replaceWith(div);
+        });
+
+
 
         const submitButton = document.createElement("button");
         submitButton.type = "button";
@@ -402,7 +404,6 @@ async function renderMultipleChoice() {
 //========== FILL QUiZZES ==========//
 
 function saveFillQuiz(quizId, userAnswers){
-    // console.log(userAnswers);
     putEntry("fill-in",
             {
                 'quiz_id': getFillDBQuizId(quizId),
@@ -505,9 +506,6 @@ function renderFillQuizzes(){
         });
         
         questions.forEach((question, questionId) => {
-
-            // console.log(question);
-
             const input = document.createElement("input");
             input.type = "text";
             input.autocapitalize = "none";

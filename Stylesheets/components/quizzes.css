@@ -77,6 +77,11 @@ quiz .correctOption{
     outline: 2px solid var(--clr-font);
     border-radius: 100%;
 }
+/* .quiz-option:has(input:checked) .optionLetter::after {
+    content: "";
+} */
+
+
 
 .formButton{
     color: var(--clr-font);
@@ -111,6 +116,11 @@ quiz .correctOption{
 quiz label {
     display: block;
     cursor: pointer;
+}
+
+quiz ol{
+    padding-left: 0;
+    margin-bottom: var(--space-4);
 }
 
 
