@@ -145,7 +145,9 @@ update-date: "23/12/2026"
 
     - Các đô thị không chỉ là trung tâm hành chính mà còn là trung tâm kinh tế, văn hoá, đổi mới sáng tạo.
 
-- Trở thành các cực thu hút đầu tư và lan toả sự phát triển đến các địa phương lân cận.– Mức độ đô thị hoá khác nhau giữa các vùng, các tỉnh, thành phố
+- Trở thành các cực thu hút đầu tư và lan toả sự phát triển đến các địa phương lân cận.
+
+- Mức độ đô thị hoá khác nhau giữa các vùng, các tỉnh, thành phố
 
 ### II. ẢNH HƯỞNG CỦA ĐÔ THỊ HOÁ
 
@@ -580,3 +582,35 @@ __b. Hạn chế__
 - Vẽ biểu đồ.
 
 - Giải thích
+
+
+# NOTE
+
+Cây công nghiệp lâu năm:
+- Cà phê (Tây Nguyên)
+- Cao su
+- Diều
+- Hồ tiêu
+- Chè
+- Dừa
+
+Cây công nghiệp hằng năm:
+
+- Cây lấy đường. Mía (phân bố nhiều ở Đồng bằng sông Cửu Long, Đông Nam Bộ, Duyên hải Nam Trung Bộ và Bắc Trung Bộ).
+- Cây lấy dầu và đạm thực vật. Lạc (đậu phộng) và đậu tương (đậu nành), tập trung ở Bắc Trung Bộ, Trung du và miền núi Bắc Bộ, Tây Nguyên và Đông Nam Bộ.
+- Cây lấy sợi. Bông vải, đay, cói và dâu tằm (trồng nhiều ở Đồng bằng sông Hồng, Đồng bằng sông Cửu Long, Tây Nguyên và Đông Nam Bộ).
+- Cây công nghiệp khác. Thuốc lá (tập trung ở Đông Nam Bộ, Duyên hải Nam Trung Bộ và miền núi phía Bắc).
+
+
+
+Nuôi cá nước ngọt
+
+- Ao, hồ, đầm, sông, suối, kênh rạch, ruộng trũng hoặc lồng bè trên sông.
+
+Nuôi cá nước lợ
+
+- Cửa sông giáp biển, đầm phá, rừng ngập mặn, vùng triều, ao lót bạt ven đê.
+
+Nuôi cá nước mặn
+
+- Vùng biển ven bờ, vịnh kín gió, quanh các đảo (nuôi lồng bè truyền thống hoặc lồng HDPE xa bờ).

@@ -12,7 +12,7 @@ const defaultThumbnailPath = "./images/no_thumbnail2.jpg";
 
 // console.log(articlesJson);
 
-// This is a copy of the same function in parseMarkdown, rename to a better name, make the code not terminate if anything fails
+// This is a copy of the same function in parseMarkdown, rename to a better name
 async function getMetadata(mdPath){
     const res = await fetch(`./articles/${mdPath}`);
     if (!res.ok){

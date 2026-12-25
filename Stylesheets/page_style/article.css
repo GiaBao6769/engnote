@@ -55,11 +55,6 @@ body.darkmode{
     --clr-fill-in: rgb(38, 38, 38);
 
 }
-
-a {
-    color: var(--clr-link);
-}
-
 main{
     margin-top: var(--space-mid);
     margin-bottom: var(--space-mid);
@@ -90,17 +85,6 @@ main > * {
     font-size: var(--font-big);
     padding: var(--space-tiny) var(--space-mid) var(--space-tiny) var(--space-mid);
 }
-
-
-
-
-#CONTENT img{
-    width: 80%;
-    display: block;
-    margin-inline: auto;
-    /* border: var(--border); */
-}
-
 
 #DESC{
     /* text-align: center; */
@@ -147,60 +131,73 @@ main > * {
     white-space: pre-wrap;
 }
 
-
 .content-summary {
     width: 80%;
     padding: var(--space-small) var(--space-mid) var(--space-small) var(--space-mid);
-
-    /* margin-bottom: var(--space-8); */
-
     border: var(--border);
     border-radius: var(--border-radius);
-
     margin-bottom: var(--space-8);
+    
+    a {
+        text-decoration: none;
+        color: var(--clr-main) !important;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    * {
+        font-family: var(--serif-font) !important;
+    }
+
+    :is(h1, h2, h3) {
+        font-size: var(--font-small);
+        margin: 0;
+        padding-bottom: var(--space-2);
+    }
+    h1 {
+        text-transform: uppercase;
+    }
+    h2 {
+        padding-left: var(--space-small);
+    }
+    h3{
+        padding-left: var(--space-mid);
+    }
 }
 
-.content-summary a {
-    text-decoration: none;
-    color: var(--clr-main);
-}
-.content-summary a:hover {
-    text-decoration: underline;
-}
 
-.content-summary :is(h1, h2, h3) {
-    font-size: var(--font-small);
-    margin: 0;
-    padding-bottom: var(--space-2);
-}
 
-.content-summary h1 {
-    text-transform: uppercase;
-}
-
-.content-summary h2 {
-    padding-left: var(--space-small);
-}
-
-.content-summary h3{
-    padding-left: var(--space-mid);
-}
 
 .article-section{
     font-size: var(--font-mid);
 }
 
+
+
 #CONTENT {
     margin-top: var(--space-6);
+
+    * {
+        font-family: var(--sans-serif-font);
+    }
+
+    > * {
+        margin-bottom: var(--margin-bottom);
+    }
+    
+    img {
+        width: 80%;
+        display: block;
+        margin-inline: auto;
+    }
+
+    a {
+        color: var(--clr-link);
+    }
 }
 
-#CONTENT * {
-    font-family: var(--sans-serif-font);
-}
-
-#CONTENT > * {
-    margin-bottom: var(--margin-bottom);
-}
 
 /* HEADINGS */
 
@@ -260,14 +257,7 @@ main > * {
     padding-left: 0.4rem;
     padding-bottom: var(--margin-bottom-list)
 }
-/* 
-#CONTENT li {
-    position: relative;
-}
 
-#CONTENT li::before {
-    position: absolute;
-}  */
 
 #CONTENT img{
     width: 70%;
