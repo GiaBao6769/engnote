@@ -2,8 +2,8 @@
     --head1-padding: 0rem;
 
     --font-size: 1.4rem;
-    --para-padding: 2rem;
-    --list-padding: 5rem;
+    --para-padding: 1rem;
+    --list-padding: 4rem;
     --border-radius: 0.25rem;
     --margin-bottom: var(--space-4);
     --margin-bottom-list: var(--space-2);
@@ -289,7 +289,7 @@ main > * {
 }
 
 #CONTENT ul ul {
-    padding-left: 2.5rem;
+    padding-left: 2rem;
 }
 
 #CONTENT li p{

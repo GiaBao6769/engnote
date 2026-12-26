@@ -12,8 +12,6 @@ I, you, he, she, it, we, they
 am/are/is
 was/were
 
-
-
 - Different pronunciation between verbs and nouns
 - Some meanings belong to a specific field such as Mathematic or Law. Try to store them in such a way that I can querry the field later.
 
@@ -44,7 +42,7 @@ Capitalize the first letter in the paranthesis if the word/phrase it indicate is
 
 - 'the'
 
-- Thêm các đoạn hoặc bài văn dài thay vì chỉ có ví dụ trong các bài viết [ ]
+- Thêm các đoạn hoặc bài văn dài thay vì chỉ có ví dụ ngắn trong các bài viết [ ]
 
 - thống nhất tên gọi 'thuận quy tắc' và 'có quy tắc' của động từ ở quá khứ
 
@@ -130,7 +128,7 @@ maybe put the preposition signals to a separated article and only refer to it as
 
 - change the way to store authors from splitting ',' to lists
 
-- add padding to h3
+- add padding to h3 [x]
 
 - change font [x]
 
@@ -142,7 +140,7 @@ maybe put the preposition signals to a separated article and only refer to it as
 
 - create saved records for exercises
 
-- per = dev
+- per = dev [x]
 
 
 

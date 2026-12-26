@@ -49,6 +49,7 @@
     color: var(--clr-main);
     font-size: 1.7rem;
     /* line-height: 0.95; */
+    font-family: var(--font-serif);
 
     display: -webkit-box;
     -webkit-box-orient: vertical;

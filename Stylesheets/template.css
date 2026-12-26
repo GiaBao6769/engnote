@@ -12,6 +12,7 @@
 .formal{
     color: var(--clr-main);
     text-transform: uppercase;
+    font-family: var(--font-serif);
     /* text-decoration: underline; */
 }
 
