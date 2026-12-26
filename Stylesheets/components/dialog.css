@@ -1,0 +1,40 @@
+#SETTING-DIALOG {
+    background: var(--clr-bg);
+    margin: auto;
+    border: none;
+    border-radius: var(--border-radius);
+    width: 80%;
+    min-height: 20rem;
+
+    padding: var(--space-4);
+}
+
+
+
+.radio-div {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.font-preview-div {
+    padding: var(--space-2);
+
+    h1 {
+        font-size: var(--font-mid);
+    }
+    p {
+        font-size: var(--font-small);
+    }
+}
+
+.font-label {
+    
+    border: 1px solid black;
+    input[type="radio"] {
+        appearance: none;
+    }    
+}
+
+.font-label:has(input:checked) {
+    outline: 5px solid yellow;
+}

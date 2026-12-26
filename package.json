@@ -6,13 +6,27 @@
     "test": "tests"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "esbuild scripts/parseMarkdown.js --bundle --format=esm --outfile=dist/parseMarkdown.bundle.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "IndexedDB",
   "dependencies": {
-    "marked": "^18.1.1"
+    "katex": "^0.18.10",
+    "marked": "^18.4.4",
+    "marked-katex-extension": "^5.1.13"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GiaBao6769/engnote.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GiaBao6769/engnote/issues"
+  },
+  "homepage": "https://github.com/GiaBao6769/engnote#readme",
+  "devDependencies": {
+    "esbuild": "^0.28.2"
   }
 }

@@ -66,11 +66,16 @@ export const params = new URLSearchParams(window.location.search);
 const permission = params.get("per");
 
 if (permission === "r"){
-    await addComponent("#NAVBAR" ,"#NAVBAR-RESTRICT-TEMP")
+    await addComponent("#NAVBAR" ,"#NAVBAR-RESTRICT-TEMP");
+}
+else if (permission === "dev") {
+    await addComponent("#NAVBAR", "#NAVBAR-DEV-TEMP");
 }
 else{
     await addComponent("#NAVBAR", "#NAVBAR-TEMP");
 }
+
+await addComponent("#SETTING-DIALOG", "#SETTING-DIALOG-TEMP")
 // await addComponent("#FOOTER", "#FOOTER-TEMP");
 
 // Change mode
@@ -110,7 +115,13 @@ catch (e) {
 }
 
 const modeToggleButton = document.getElementById("MODE-TOGGLE-BUTTON");
-modeToggleButton.addEventListener("click", toggleMode);
+
+try{
+    modeToggleButton.addEventListener("click", toggleMode);
+}
+catch (err) {
+    console.error(err);
+}
 
 function toggleMode(){
     if (document.body.classList.contains("lightmode")){
@@ -120,4 +131,36 @@ function toggleMode(){
         setMode("lightmode");
     }
     console.log("Mode changed")
+}
+
+
+
+
+try{
+    const settingDialog = document.getElementById("SETTING-DIALOG");
+    const settingButton = document.getElementById("SETTING-BUTTON");
+    const settingCloseButton = document.getElementById("DIALOG-CLOSE-BUTTON");
+
+    settingButton.onclick = () => settingDialog.showModal();
+    settingCloseButton.onclick = () => settingDialog.close();
+
+    function initSerifFontSelector() {
+        try{
+            const inputs = settingDialog.querySelectorAll(".radio-option > input");
+            inputs.forEach(input => {
+                    input.addEventListener("change", event => {
+                        console.log(input.value);
+                        document.body.setAttribute(`data-${input.name}`, input.value);
+                    });
+                });
+        }
+        catch (err) {
+            console.error(err);
+        }
+    }
+    
+    initSerifFontSelector();
+}
+catch (err) {
+    console.error(err);
 }

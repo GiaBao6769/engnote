@@ -121,20 +121,24 @@
             "english/vocabulary/IELTS/task2_technology_science.md"
         ]
     },
+
     
+    {
+        "name": "Địa lý 12",
+        "type": "group",
+        "paths": [
+            "hidden/dia_ly.md",
+            "hidden/diaLy_CKI.md",
+            "hidden/diaLy12_tracNghiem_CKI.md"
+        ]
+    },
+
     {
         "name": "Miscellaneous",
         "type": "group",
-        
-        "paths": 
-        [
-
-            "hidden/gdqp.md",
-            "hidden/dia_ly.md",
-            "hidden/diaLy_CKI.md",
+        "paths": [
             "hidden/lich_su_12_giua_ki_I.md",
-            "hidden/diaLy12_tracNghiem_CKI.md"
-
+            "hidden/advanced_integration_ALM.md"
         ]
     }
 ],

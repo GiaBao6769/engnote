@@ -94,17 +94,17 @@ quiz .correctOption{
     margin-left: var(--space-4);
 
     font-size: var(--font-mid);
-}
 
-.formButton:active{
-    background-color: aliceblue;
-    transform: scale(0.98);
-}
+    & :active {
+        background-color: aliceblue;
+        transform: scale(0.98);
+    }
 
-.formButton:hover{
-    background-color: var(--clr-main-light)
-}
+    & :hover {
+        background-color: var(--clr-main-light)
+    }
 
+}
 .quiz-zone {
     background-color: var(--clr-slight-highlight);
     padding: var(--space-6);
@@ -116,11 +116,6 @@ quiz .correctOption{
 quiz label {
     display: block;
     cursor: pointer;
-}
-
-quiz ol{
-    padding-left: 0;
-    margin-bottom: var(--space-4);
 }
 
 

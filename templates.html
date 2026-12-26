@@ -71,9 +71,38 @@
             </a></li>
         </ul>
 
-        <button id="MODE-TOGGLE-BUTTON">
+        <button id="MODE-TOGGLE-BUTTON" class="nav-button">
             <img id="SUN-ICON" class="mode-icon" src="images/SVG/sun.svg" alt="light">
             <img id="MOON-ICON" class="mode-icon hidden" src="images/SVG/moon.svg" alt="dark">
+        </button>
+    </nav>
+
+</template>
+
+<template id="NAVBAR-DEV-TEMP">
+
+    <nav id="NAVBAR">
+        <a href="./articles.html?c=hidden&per=dev"><img id = "NAV-LOGO" src="images/logo.jpg"></a>
+
+        <ul>
+            <li><a href="./articles.html" class="nav-appendix">
+                <img class="nav-icon" src="images/SVG/home.svg">
+                <p>Trang chủ</p>
+            </a></li>
+
+            <li><a href="./articles.html" class="nav-appendix">
+                <img class="nav-icon" src="images/SVG/open_book.svg">
+                <p>Bài viết</p>
+            </a></li>
+
+            <li><a href="./articles.html?c=problems" class="nav-appendix">
+                <img class="nav-icon" src="images/SVG/sheet_list.svg">
+                <p>Bài tập</p>
+            </a></li>
+        </ul>
+
+        <button id="SETTING-BUTTON" class="nav-button">
+            <img id="SETTING-ICON" class="mode-icon" src="images/SVG/setting.svg" alt="light">
         </button>
     </nav>
 
@@ -84,7 +113,7 @@
         <nav id="NAVBAR">
         <a href="#"><img id = "NAV-LOGO" src="images/logo.jpg"></a>
 
-        <button id="MODE-TOGGLE-BUTTON">
+        <button id="MODE-TOGGLE-BUTTON" class="nav-button">
             <img id="SUN-ICON" class="mode-icon" src="images/SVG/sun.svg" alt="light">
             <img id="MOON-ICON" class="mode-icon hidden" src="images/SVG/moon.svg" alt="dark">
         </button>
@@ -163,6 +192,80 @@
         </a>
     </div>
     
+</template>
+
+
+<template id="SETTING-DIALOG-TEMP">
+    <dialog id="SETTING-DIALOG">
+        <h2>THIS IS A DIALOG</h2>
+        <button id="DIALOG-CLOSE-BUTTON">Close</button>
+
+        <h1>Serif font</h1>
+
+        <div id="SERIF-FONT-SELECTOR" class="radio-div">
+            <label class="radio-option font-label">
+                <div class="font-preview-div">
+                    <h1 style="font-family: Tinos">This is the heading</h1>
+                    <p style="font-family: Tinos">This is the paragraph</p>
+                    <p style="font-family: Tinos"><i>This is the paragraph</i></p>
+                </div>
+                <input type="radio" name="serif-font" value="Tinos">
+            </label>
+
+            <label class="radio-option font-label">
+                <div class="font-preview-div">
+                    <h1 style="font-family: Cambria">This is the heading</h1>
+                    <p style="font-family: Cambria">This is the paragraph<p>
+                    <p style="font-family: Cambria"><i>This is the paragraph</i><p>
+                </div>
+                <input type="radio" name="serif-font" value="Cambria">
+            </label>
+
+            <label class="radio-option font-label">
+                <div class="font-preview-div">
+                    <h1 style="font-family: serif">This is the heading</h1>
+                    <p style="font-family: serif">This is the paragraph</p>
+                    <p style="font-family: serif"><i>This is the paragraph</i></p>
+                </div>
+                <input type="radio" name="serif-font" value="serif">
+            </label>
+        </div>
+
+        <div id="SANS-SERIF-FONT-SELECTOR" class="radio-div">
+            <label class="radio-option font-label">
+                <div class="font-preview-div">
+                    <p style="font-family: 'Google Sans'">This is the paragraph</p>
+                    <p style="font-family: 'Google Sans'"><i>This is the paragraph</i></p>
+                </div>
+                <input type="radio" name="sans-serif-font" value="Google Sans">
+            </label>
+
+            <label class="radio-option font-label">
+                <div class="font-preview-div">
+                    <p style="font-family: Arial">This is the paragraph<p>
+                    <p style="font-family: Arial"><i>This is the paragraph</i><p>
+                </div>
+                <input type="radio" name="sans-serif-font" value="Arial">
+            </label>
+
+            <label class="radio-option font-label">
+                <div class="font-preview-div">
+                    <p style="font-family: Helvetica">This is the paragraph</p>
+                    <p style="font-family: Helvetica"><i>This is the paragraph</i></p>
+                </div>
+                <input type="radio" name="sans-serif-font" value="Helvetica">
+            </label>
+
+            <label class="radio-option font-label">
+                <div class="font-preview-div">
+                    <p style="font-family: sans-serif">This is the paragraph</p>
+                    <p style="font-family: sans-serif"><i>This is the paragraph</i></p>
+                </div>
+                <input type="radio" name="sans-serif-font" value="sans-serif">
+            </label>
+        </div>
+
+    </dialog>
 </template>
 
 

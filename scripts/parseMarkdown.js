@@ -1,4 +1,9 @@
 import { marked } from "../node_modules/marked/lib/marked.esm.js";
+
+import katex from "../node_modules/katex/dist/katex.mjs";
+import markedKatex from "../node_modules/marked-katex-extension/lib/index.esm.js";
+
+
 import { getJson, getComponent, params} from "./main.js"
 import {putEntry, getEntry, deleteEntry} from "./db.js"
 
@@ -30,6 +35,11 @@ else{
 
     mdPath += indirectPathJson[indirectPath];
 }
+
+// intialize latex parser for marked
+marked.use(markedKatex({
+    throwOnError: false
+}));
 
 // intialize renderer for md
 const renderer = new marked.Renderer();
